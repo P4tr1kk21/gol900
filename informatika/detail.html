@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Detail futbalovej výbavy v GÓL 90.">
+  <title>Produkt | GÓL 90</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Gól 90 – hlavná stránka"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 11 6 0 3 5-2 6h-7l-3-6 3-5Z M13 11 8 7 M19 11l5-4 M10 16H4 M22 16h6 M13 22l-3 4 M20 22l3 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></span><span class="brand-name">GÓL <span class="brand-light">90</span></span></a>
+    <nav class="main-nav" aria-label="Hlavná navigácia"><a href="index.html">Domov</a><a class="active" href="detail.html" aria-current="page">Produkt</a><a href="hra.html">Hra</a><a href="darcekove-karty.html">Darčekové karty</a><a href="objednavka.html">Objednávka</a></nav>
+    <a class="header-cta" href="objednavka.html">Nakupovať <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main class="page-width inner-page">
+    <p class="breadcrumbs"><a href="index.html#produkty">Produkty</a><span>/</span><span id="detail-breadcrumb">Dres Real Madrid</span></p>
+    <section class="detail-layout">
+      <div class="detail-photo"><img id="detail-image" src="dres-real-madrid.png" alt="Biely domáci dres Real Madrid"><span class="photo-label" id="detail-tag">DOMÁCA EDÍCIA · 2025/26</span><a class="detail-image-credit" id="detail-image-credit" href="https://commons.wikimedia.org/wiki/File:Cresento_shin_pad.png" hidden></a></div>
+      <div class="detail-copy">
+        <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> <span id="detail-eyebrow">Pre verných fanúšikov</span></p>
+        <h1 id="detail-title">DRES REAL MADRID</h1>
+        <p class="detail-price" id="detail-price-wrap"><span id="detail-price">79,90</span> <span>€</span></p>
+        <p class="detail-description" id="detail-description">Ukáž, komu fandíš. Ľahký pohodlný dres s priedušnou tkaninou je pripravený na zápas na tribúne aj na ihrisku.</p>
+        <a class="detail-source-link" id="detail-source-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Pozrieť model a originálne fotografie na Unisporte <span aria-hidden="true">↗</span></a>
+        <ul class="feature-list" id="detail-features"><li>Ľahký a priedušný materiál</li><li>Športový strih na pohodlný pohyb</li><li>Veľkosti S až XL</li></ul>
+        <form class="detail-order" id="detail-order-form" action="objednavka.html" method="get">
+          <input type="hidden" name="produkt" id="detail-product-id" value="real-madrid">
+          <div class="form-row boot-edition-choice" id="detail-edition-row" hidden><label for="detail-edition">Verzia kopačiek</label><select id="detail-edition" name="edicia"></select><small id="detail-edition-note"></small></div>
+          <div class="form-row"><label for="detail-size">Vyber veľkosť</label><select id="detail-size" name="velkost" required></select></div>
+          <p class="detail-availability" id="detail-availability" role="status" aria-live="polite">Vyber veľkosť pre orientačnú dostupnosť.</p>
+          <fieldset class="jersey-personalization" id="jersey-personalization" hidden>
+            <legend>Urob si dres svoj <span>+8,00 €</span></legend>
+            <label class="personalization-toggle"><input id="personalization-enabled" type="checkbox"><span>Pridať meno a číslo na chrbát</span></label>
+            <div class="personalization-fields" id="personalization-fields" hidden>
+              <div class="form-row"><label for="jersey-name">Meno na drese</label><input id="jersey-name" type="text" maxlength="12" autocomplete="off" placeholder="Napr. MARTIN" disabled></div>
+              <div class="form-row"><label for="jersey-number">Číslo</label><input id="jersey-number" type="number" min="1" max="99" inputmode="numeric" placeholder="10" disabled></div>
+              <p class="personalization-preview" id="personalization-preview">MARTIN <strong>10</strong></p>
+              <p class="personalization-note">Ukážkový náhľad personalizácie. Príplatok sa pripočíta ku každému dresu.</p>
+            </div>
+          </fieldset>
+          <p class="detail-final-price" id="detail-final-price" hidden></p>
+          <button class="button button-dark" type="submit">Pokračovať k objednávke <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="delivery-note"><span aria-hidden="true">↗</span> Orientačné doručenie 2–4 pracovné dni. Ukážkový odhad.</p>
+      </div>
+    </section>
+    <section class="detail-picks" aria-labelledby="detail-picks-title">
+      <div class="detail-picks-heading">
+        <div><p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Tvoja zápasová zostava</p><h2 id="detail-picks-title">VIAC NEŽ <span>JEDEN KÚSOK.</span></h2></div>
+        <a href="index.html#produkty">Pozrieť celú výbavu <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="detail-picks-grid">
+        <a class="detail-pick" href="detail.html?produkt=nike-mercurial">
+          <span class="detail-pick-image"><img src="https://images.unsplash.com/photo-1620650663852-9ff13eb84d8f?auto=format&fit=crop&w=700&q=80" alt="Futbalové kopačky na ihrisku"><span>KOPAČKY</span></span>
+          <span class="detail-pick-info"><strong>Nike Mercurial</strong><span>119,00 € <b aria-hidden="true">↗</b></span></span>
+        </a>
+        <a class="detail-pick" href="detail.html?produkt=match-ball">
+          <span class="detail-pick-image"><img src="match-pro-ball.png" alt="Zápasová futbalová lopta"><span>ZÁPASOVÁ VÝBAVA</span></span>
+          <span class="detail-pick-info"><strong>Lopta Match Pro</strong><span>39,90 € <b aria-hidden="true">↗</b></span></span>
+        </a>
+        <a class="detail-pick" href="detail.html?produkt=arsenal">
+          <span class="detail-pick-image"><img src="https://images.unsplash.com/photo-1577212017184-80cc0da11082?auto=format&fit=crop&w=700&q=80" alt="Červeno-biely futbalový dres"><span>FANÚŠIKOVSKÁ EDÍCIA</span></span>
+          <span class="detail-pick-info"><strong>Dres Arsenal</strong><span>69,90 € <b aria-hidden="true">↗</b></span></span>
+        </a>
+        <a class="detail-pick" href="detail.html?produkt=scarf">
+          <span class="detail-pick-image"><img src="sal-slovensko.png" alt="Fanúšikovský šál Slovenska"><span>NA TRIBÚNU</span></span>
+          <span class="detail-pick-info"><strong>Šál Slovensko</strong><span>18,50 € <b aria-hidden="true">↗</b></span></span>
+        </a>
+      </div>
+    </section>
+    <section class="size-section"><div class="size-intro"><p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Vyber si výbavu</p><h2 id="detail-options-title">VEĽKOSTI NA VÝBER</h2><p id="detail-options-description">Vyber si veľkosť produktu.</p></div>
+      <div class="table-wrap"><table class="data-table"><caption id="detail-table-caption">Veľkostné možnosti produktu</caption><thead><tr><th scope="col">Možnosť</th><th scope="col">Výber</th></tr></thead><tbody id="detail-options"></tbody></table></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-main page-width">
+    <div class="footer-brand"><a class="brand brand-footer" href="index.html" aria-label="Gól 90 – hlavná stránka"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 11 6 0 3 5-2 6h-7l-3-6 3-5Z M13 11 8 7 M19 11l5-4 M10 16H4 M22 16h6 M13 22l-3 4 M20 22l3 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></span><span class="brand-name">GÓL <span class="brand-light">90</span></span></a><p>Futbal patrí všetkým.<br>Hraj, fandi a ži naplno.</p></div>
+    <div class="footer-column"><h2>Rýchle odkazy</h2><a href="index.html#produkty">Produkty</a><a href="darcekove-karty.html">Darčekové karty</a><a href="index.html#sprievodca">Veľkosti a informácie</a><a href="index.html#recenzie">Recenzie</a></div>
+    <div class="footer-column"><h2>Nákup</h2><a href="objednavka.html">Objednávka</a><a href="index.html#faq">Časté otázky</a><a href="detail.html?produkt=real-madrid">Detail produktu</a></div>
+    <div class="footer-column hours-column"><h2>Informácie</h2><p class="footer-note">Ukážkový obchod: objednávky ani platby sa nespracúvajú. Dostupnosť a doručenie sú orientačné ukážkové údaje.</p></div>
+  </div><div class="footer-bottom"><div class="page-width footer-bottom-inner"><span>© 2026 GÓL 90. Všetky práva vyhradené.</span><span>HRAJ SVOJE. FANDI NAPLNO.</span></div></div></footer>
+  <script>
+    const products = {
+      'real-madrid': {
+        name: 'Dres Real Madrid',
+        price: '79,90',
+        campaignPrice: '67,92',
+        tag: 'DOMÁCA EDÍCIA · 2025/26',
+        eyebrow: 'Pre verných fanúšikov',
+        image: 'dres-real-madrid.png',
+        alt: 'Biely domáci dres Real Madrid s čiernymi a zlatými detailmi',
+        description: 'Ukáž, komu fandíš. Ľahký pohodlný domáci dres Real Madrid s priedušnou tkaninou je pripravený na zápas na tribúne aj na ihrisku.',
+        options: ['S', 'M', 'L', 'XL'],
+        features: ['Domáci dres Real Madrid', 'Ľahký a priedušný materiál', 'Veľkosti na výber: S až XL']
+      },
+      'nike-mercurial': {
+        name: 'Nike Mercurial',
+        price: '119,00',
+        campaignPrice: '101,15',
+        tag: 'KOPAČKY · AG PODRÁŽKA',
+        eyebrow: 'Rýchlosť na ihrisku',
+        image: 'https://images.unsplash.com/photo-1620650663852-9ff13eb84d8f?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Futbalové kopačky Nike Mercurial na ihrisku',
+        description: 'Ľahké futbalové kopačky Nike Mercurial s AG podrážkou sú určené na rýchle zmeny smeru a hru na umelej tráve.',
+        options: ['39', '40', '41', '42', '43', '44', '45', '46'],
+        editions: { academy: 11900, pro: 15900, elite: 19900 },
+        features: ['AG podrážka na umelú trávu', 'Ľahká konštrukcia', 'Veľkosti EU 39 až 46']
+      },
+      'adidas-ball': {
+        name: 'Lopta Adidas',
+        price: '27,92',
+        originalPrice: '34,90',
+        tag: 'VEĽKOSŤ 5',
+        eyebrow: 'Na tréning aj zápas',
+        image: 'https://images.unsplash.com/photo-1783957470909-22b674cae704?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Futbalová lopta Adidas v tráve',
+        description: 'Tréningová futbalová lopta Adidas vo veľkosti 5 na pravidelné tréningy a rekreačné zápasy.',
+        options: ['5'],
+        features: ['Tréningové vyhotovenie', 'Štandardná veľkosť 5', 'Vhodná na tréning aj rekreačnú hru']
+      },
+      gloves: {
+        name: 'Brankárske rukavice',
+        price: '39,92',
+        originalPrice: '49,90',
+        tag: 'GRIP PRO',
+        eyebrow: 'Istota pri každom zákroku',
+        image: 'https://images.unsplash.com/photo-1632072820781-79f3a064f640?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Brankárske rukavice na futbalovom ihrisku',
+        description: 'Brankárske rukavice Grip Pro s latexovou dlaňou pomáhajú udržať pevný úchop pri tréningu aj zápase.',
+        options: ['7', '8', '9', '10'],
+        features: ['Grip Pro', 'Latexová dlaň', 'Veľkosti na výber: 7 až 10']
+      },
+      scarf: {
+        name: 'Šál Slovensko',
+        price: '18,50',
+        tag: 'SLOVENSKO',
+        eyebrow: 'Fandi naplno',
+        image: 'sal-slovensko.png',
+        alt: 'Bielo-modro-červený fanúšikovský šál Slovenska',
+        description: 'Obojstranný fanúšikovský šál Slovensko na tribúnu, cestu na zápas aj každodenné nosenie.',
+        options: ['univerzalna'],
+        features: ['Motív Slovenska', 'Obojstranné vyhotovenie', 'Univerzálna veľkosť']
+      },
+      'sports-bag': {
+        name: 'Športová taška',
+        price: '42,00',
+        tag: 'GÓL 90 TEAM · 35 L',
+        eyebrow: 'Výbava vždy poruke',
+        image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Športová taška na cestu za zápasom',
+        description: 'Priestranná 35-litrová taška na tréningovú výbavu, obuv a všetko potrebné na cestu za zápasom.',
+        options: ['univerzalna'],
+        features: ['Objem 35 litrov', 'Priestor na tréningovú výbavu', 'Univerzálna veľkosť']
+      },
+      arsenal: {
+        name: 'Dres Arsenal',
+        price: '69,90',
+        campaignPrice: '59,42',
+        tag: 'FANÚŠIKOVSKÁ EDÍCIA · 2026',
+        eyebrow: 'Pre verných fanúšikov',
+        image: 'https://images.unsplash.com/photo-1577212017184-80cc0da11082?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Červeno-biely futbalový dres Arsenal',
+        description: 'Ukáž, komu fandíš. Fanúšikovský dres Arsenalu s pohodlným strihom na zápas, tréning aj tribúnu.',
+        options: ['S', 'M', 'L', 'XL'],
+        features: ['Fanúšikovský dres Arsenal', 'Pohodlný športový strih', 'Veľkosti na výber: S až XL']
+      },
+      'nike-tiempo': {
+        name: 'Nike Tiempo',
+        price: '99,00',
+        campaignPrice: '84,15',
+        tag: 'KOPAČKY · FG PODRÁŽKA',
+        eyebrow: 'Kontrola na ihrisku',
+        image: 'https://images.unsplash.com/photo-1620650663852-9ff13eb84d8f?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Futbalové kopačky Nike na ihrisku',
+        description: 'Futbalové kopačky Nike Tiempo s FG podrážkou na pevný prírodný povrch.',
+        options: ['39', '40', '41', '42', '43', '44', '45', '46'],
+        editions: { academy: 9900, pro: 13900, elite: 17900 },
+        features: ['FG podrážka na prírodný trávnik', 'Pohodlný strih', 'Veľkosti EU 39 až 46']
+      },
+      'match-ball': {
+        name: 'Lopta Match Pro',
+        price: '39,90',
+        tag: 'ZÁPASOVÁ · VEĽKOSŤ 5',
+        eyebrow: 'Na tréning aj zápas',
+        image: 'match-pro-ball.png',
+        alt: 'Biela zápasová lopta Adidas s červenými a žltými detailmi',
+        description: 'Zápasová futbalová lopta vo veľkosti 5 na tréningy aj priateľské zápasy.',
+        options: ['5'],
+        features: ['Zápasové vyhotovenie', 'Štandardná veľkosť 5', 'Vhodná na tréning aj zápas']
+      },
+      'shin-guards': {
+        name: 'Chrániče Pro Shield',
+        price: '24,90',
+        tag: 'OCHRANA',
+        eyebrow: 'Istota pri každom súboji',
+        image: 'https://upload.wikimedia.org/wikipedia/commons/3/32/Cresento_shin_pad.png',
+        alt: 'Futbalový chránič holene',
+        imageCredit: 'Sanjivn10 · CC BY-SA 4.0',
+        description: 'Ľahké futbalové chrániče holení na ochranu pri tréningu aj zápase.',
+        options: ['S', 'M', 'L'],
+        features: ['Ľahké ochranné vyhotovenie', 'Nastaviteľné veľkosti S až L', 'Autor obrázka: Sanjivn10, licencia CC BY-SA 4.0']
+      },
+      'training-jersey': {
+        name: 'Tréningový dres GÓL 90',
+        price: '34,90',
+        tag: 'TRÉNING',
+        eyebrow: 'Pohodlie pri každom tréningu',
+        image: 'treningovy-dres.png',
+        alt: 'Čierny vzorovaný tréningový dres Adidas',
+        description: 'Ľahký tréningový dres s výrazným vzorom a pohodlným športovým strihom.',
+        options: ['S', 'M', 'L', 'XL'],
+        features: ['Ľahký športový materiál', 'Vhodný na tréning', 'Veľkosti na výber: S až XL']
+      },
+      'matchday-bottle': {
+        name: 'Fľaša Matchday',
+        price: '12,50',
+        tag: 'DOPLNKY · 750 ML',
+        eyebrow: 'Pitný režim na ihrisku',
+        image: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Športová fľaša na vodu',
+        description: 'Športová fľaša s objemom 750 ml na tréning, zápas aj každodenné použitie.',
+        options: ['univerzalna'],
+        features: ['Objem 750 ml', 'Praktická na šport', 'Univerzálna veľkosť']
+      },
+      'team-red-jersey': {
+        name: 'Dres Team Red',
+        price: '74,90',
+        tag: 'FANÚŠIKOVSKÝ · ČERVENÝ',
+        eyebrow: 'Pre verných fanúšikov',
+        image: 'https://images.unsplash.com/photo-1772474659559-7d009fef11df?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Červené futbalové dresy zavesené v šatni',
+        description: 'Červený fanúšikovský dres s pohodlným športovým strihom na tribúnu, tréning aj voľný čas.',
+        options: ['S', 'M', 'L', 'XL'],
+        features: ['Červené fanúšikovské vyhotovenie', 'Pohodlný športový strih', 'Veľkosti na výber: S až XL']
+      },
+      'retro-stripe-jersey': {
+        name: 'Dres Retro Stripe',
+        price: '64,90',
+        tag: 'PRUHOVANÝ · RETRO ŠTÝL',
+        eyebrow: 'Klasika na tribúnu aj ihrisko',
+        image: 'https://images.unsplash.com/photo-1616124619460-ff4ed8f4683c?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Pruhovaný červeno-bielo-čierny športový dres',
+        description: 'Pruhovaný športový dres v retro štýle s pohodlným strihom na zápas, tréning aj fandeniu.',
+        options: ['S', 'M', 'L', 'XL'],
+        features: ['Retro pruhovaný dizajn', 'Ľahký športový strih', 'Veľkosti na výber: S až XL']
+      },
+      'adidas-copa-boots': {
+        name: 'Adidas Copa',
+        price: '89,90',
+        tag: 'KOPAČKY · FG',
+        eyebrow: 'Kontrola na prírodnom trávniku',
+        image: 'https://images.unsplash.com/photo-1511886929837-354d827aae26?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Čierne futbalové kopačky Adidas pri lopte na tráve',
+        description: 'Futbalové kopačky Adidas s FG podrážkou na pevný prírodný trávnik a pravidelný tréning.',
+        options: ['39', '40', '41', '42', '43', '44', '45', '46'],
+        editions: { academy: 8990, pro: 12990, elite: 16990 },
+        features: ['FG podrážka na prírodný trávnik', 'Klasické čierne vyhotovenie', 'Veľkosti EU 39 až 46']
+      },
+      'adidas-speed-boots': {
+        name: 'Adidas Speed',
+        price: '99,90',
+        tag: 'KOPAČKY · FG',
+        eyebrow: 'Rýchlosť na ihrisku',
+        image: 'https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Pár oranžových futbalových kopačiek Adidas',
+        description: 'Ľahké futbalové kopačky Adidas v oranžovom vyhotovení na rýchlu hru na pevnom prírodnom povrchu.',
+        options: ['39', '40', '41', '42', '43', '44', '45', '46'],
+        editions: { academy: 9990, pro: 13990, elite: 17990 },
+        features: ['FG podrážka na prírodný trávnik', 'Výrazné oranžové vyhotovenie', 'Veľkosti EU 39 až 46']
+      },
+      'nike-vapor-17-boots': {
+        name: 'Nike Mercurial Vapor 17',
+        price: '119,90',
+        tag: 'KOPAČKY · FG',
+        eyebrow: 'Rýchlosť na ihrisku',
+        image: 'https://images.unsplash.com/photo-1451256656121-9ffc0c898a49?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Červenooranžová futbalová kopačka pri hre na tráve',
+        imageCredit: 'Referenčná fotografia · Unsplash',
+        imageCreditUrl: 'https://images.unsplash.com/photo-1451256656121-9ffc0c898a49?auto=format&fit=crop&w=1400&q=85',
+        sourceUrl: 'https://www.unisportstore.com/football-boots/nike-mercurial-vapor-17-elite-fg-break-em/475706/',
+        description: 'Modelový rad Mercurial Vapor pre svižný pohyb a rýchle zmeny smeru na pevnom prírodnom povrchu.',
+        options: ['39', '40', '41', '42', '43', '44', '45', '46'],
+        editions: { academy: 11990, pro: 15990, elite: 19990 },
+        features: ['Rýchlostný typ kopačiek', 'FG podrážka na pevný prírodný povrch', 'Veľkosti EU 39 až 46']
+      },
+      'nike-superfly-11-boots': {
+        name: 'Nike Mercurial Superfly 11',
+        price: '124,90',
+        tag: 'KOPAČKY · FG',
+        eyebrow: 'Rýchlosť na ihrisku',
+        image: 'https://images.unsplash.com/photo-1768696082140-e042cf8223e7?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Čierna futbalová kopačka s modrými detailmi',
+        imageCredit: 'Referenčná fotografia · Unsplash',
+        imageCreditUrl: 'https://images.unsplash.com/photo-1768696082140-e042cf8223e7?auto=format&fit=crop&w=1400&q=85',
+        sourceUrl: 'https://www.unisportstore.com/football-boots/zm-superfly-11-elite-fg-whiteblur-brt-crimson/475726/',
+        description: 'Členkový modelový rad Superfly pre hráčov, ktorí hľadajú ľahký strih a rýchlu hru na pevnom povrchu.',
+        options: ['39', '40', '41', '42', '43', '44', '45', '46'],
+        editions: { academy: 12490, pro: 16990, elite: 20990 },
+        features: ['Členkový strih', 'FG podrážka na pevný prírodný povrch', 'Veľkosti EU 39 až 46']
+      },
+      'nike-phantom-6-boots': {
+        name: 'Nike Phantom 6',
+        price: '119,90',
+        tag: 'KOPAČKY · FG',
+        eyebrow: 'Cit pre loptu',
+        image: 'https://images.unsplash.com/photo-1597274707167-0c880e6c72d0?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Biele futbalové kopačky s ružovými detailmi',
+        imageCredit: 'Referenčná fotografia · Unsplash',
+        imageCreditUrl: 'https://images.unsplash.com/photo-1597274707167-0c880e6c72d0?auto=format&fit=crop&w=1400&q=85',
+        sourceUrl: 'https://www.unisportstore.com/football-boots/nike-phantom-6-elite-low-cut-fg-erling-haaland-personal-edition/485564/',
+        description: 'Modelový rad Phantom je zameraný na kontrolu lopty a presnú hru na pevnom prírodnom povrchu.',
+        options: ['39', '40', '41', '42', '43', '44', '45', '46'],
+        editions: { academy: 11990, pro: 15990, elite: 20990 },
+        features: ['Typ zameraný na kontrolu', 'FG podrážka na pevný prírodný povrch', 'Veľkosti EU 39 až 46']
+      },
+      'nike-tiempo-maestro-boots': {
+        name: 'Nike Tiempo Maestro',
+        price: '109,90',
+        tag: 'KOPAČKY · FG',
+        eyebrow: 'Kontrola na ihrisku',
+        image: 'https://images.unsplash.com/photo-1674023797418-5df05e00b6cd?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Modrá futbalová kopačka s limetkovými detailmi',
+        imageCredit: 'Referenčná fotografia · Unsplash',
+        imageCreditUrl: 'https://images.unsplash.com/photo-1674023797418-5df05e00b6cd?auto=format&fit=crop&w=1400&q=85',
+        sourceUrl: 'https://www.unisportstore.com/football-boots/tiempo-maestro-elite-fg-lv8-blacklaser-orange-hyper-crimson/438059/',
+        description: 'Modelový rad Tiempo Maestro prináša klasickejší strih a pohodlný kontakt s loptou na prírodnom trávniku.',
+        options: ['39', '40', '41', '42', '43', '44', '45', '46'],
+        editions: { academy: 10990, pro: 14990, elite: 18990 },
+        features: ['Klasický typ kopačiek', 'FG podrážka na pevný prírodný povrch', 'Veľkosti EU 39 až 46']
+      },
+      'adidas-f50-hyperfast-boots': {
+        name: 'adidas F50 Hyperfast',
+        price: '119,90',
+        tag: 'KOPAČKY · FG',
+        eyebrow: 'Rýchlosť na ihrisku',
+        image: 'https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Oranžové futbalové kopačky adidas na ihrisku',
+        imageCredit: 'Referenčná fotografia · Unsplash',
+        imageCreditUrl: 'https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=1400&q=85',
+        sourceUrl: 'https://www.unisportstore.com/football-boots/adidas-f50-hyperfast-elite-fg-final-rush/469777/',
+        description: 'Ľahký rýchlostný modelový rad F50 na svižnú hru a rýchle zrýchlenia na pevnom povrchu.',
+        options: ['39', '40', '41', '42', '43', '44', '45', '46'],
+        editions: { academy: 11990, pro: 15990, elite: 19990 },
+        features: ['Rýchlostný typ kopačiek', 'FG podrážka na pevný prírodný povrch', 'Veľkosti EU 39 až 46']
+      },
+      'adidas-predator-boots': {
+        name: 'adidas Predator',
+        price: '119,90',
+        tag: 'KOPAČKY · FG',
+        eyebrow: 'Istota pri práci s loptou',
+        image: 'https://images.unsplash.com/photo-1545290211-eab92ace93ea?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Červeno-čierna futbalová kopačka na bielom pozadí',
+        imageCredit: 'Referenčná fotografia · Unsplash',
+        imageCreditUrl: 'https://images.unsplash.com/photo-1545290211-eab92ace93ea?auto=format&fit=crop&w=1400&q=85',
+        sourceUrl: 'https://www.unisportstore.com/football-boots/adidas-predator-elite-fold-over-tongue-fg-final-rush/469008/',
+        description: 'Modelový rad Predator pre hráčov, ktorí uprednostňujú kontrolu lopty a stabilný záber.',
+        options: ['39', '40', '41', '42', '43', '44', '45', '46'],
+        editions: { academy: 11990, pro: 15990, elite: 19990 },
+        features: ['Typ zameraný na kontrolu', 'FG podrážka na pevný prírodný povrch', 'Veľkosti EU 39 až 46']
+      },
+      'adidas-adipure-boots': {
+        name: 'adidas adiPURE',
+        price: '129,90',
+        tag: 'KOPAČKY · FG',
+        eyebrow: 'Klasika na ihrisku',
+        image: 'https://images.unsplash.com/photo-1684355414454-ed132f6c41cd?auto=format&fit=crop&w=1400&q=85',
+        alt: 'Pár svetlých futbalových kopačiek na tmavom pozadí',
+        imageCredit: 'Referenčná fotografia · Unsplash',
+        imageCreditUrl: 'https://images.unsplash.com/photo-1684355414454-ed132f6c41cd?auto=format&fit=crop&w=1400&q=85',
+        sourceUrl: 'https://www.unisportstore.com/football-boots/adidas-adipure-elite-fg/490253/',
+        description: 'Klasicky ladený modelový rad adiPURE pre pohodlný kontakt s loptou na pevnom prírodnom povrchu.',
+        options: ['39', '40', '41', '42', '43', '44', '45', '46'],
+        editions: { academy: 12990, pro: 16990, elite: 21990 },
+        features: ['Klasický strih', 'FG podrážka na pevný prírodný povrch', 'Veľkosti EU 39 až 46']
+      }
+    };
+    const christmasCampaignActive = Date.now() < Date.parse('2026-12-25T00:00:00+01:00');
+    const query = new URLSearchParams(window.location.search);
+    const productId = query.get('produkt') || 'real-madrid';
+    const product = products[productId];
+    if (!product) {
+      window.location.replace('index.html#produkty');
+    } else {
+      const sizeSelect = document.getElementById('detail-size');
+      const optionsBody = document.getElementById('detail-options');
+      const orderProductInput = document.getElementById('detail-product-id');
+      const image = document.getElementById('detail-image');
+      const imageCredit = document.getElementById('detail-image-credit');
+      const sourceLink = document.getElementById('detail-source-link');
+      const editionRow = document.getElementById('detail-edition-row');
+      const editionSelect = document.getElementById('detail-edition');
+      const editionNote = document.getElementById('detail-edition-note');
+      const sizes = product.options.map((size) => size === 'univerzalna' ? 'Univerzálna' : size);
+      document.title = `${product.name} | GÓL 90`;
+      document.getElementById('detail-breadcrumb').textContent = product.name;
+      image.src = product.image;
+      image.alt = product.alt;
+      if (product.sourceUrl) {
+        sourceLink.href = product.sourceUrl;
+        sourceLink.hidden = false;
+      } else {
+        sourceLink.hidden = true;
+      }
+      if (product.imageCredit) {
+        imageCredit.href = product.imageCreditUrl || 'https://commons.wikimedia.org/wiki/File:Cresento_shin_pad.png';
+        imageCredit.textContent = product.imageCredit;
+        imageCredit.target = '_blank';
+        imageCredit.rel = 'noopener noreferrer';
+        imageCredit.hidden = false;
+      } else {
+        imageCredit.hidden = true;
+      }
+      document.getElementById('detail-tag').textContent = product.tag;
+      document.getElementById('detail-eyebrow').textContent = product.eyebrow;
+      document.getElementById('detail-title').textContent = product.name.toLocaleUpperCase('sk');
+      const priceWrap = document.getElementById('detail-price-wrap');
+      const requestedEdition = query.get('edicia');
+      const editionLabels = { academy: 'Academy', pro: 'Pro', elite: 'Elite' };
+      if (product.editions) {
+        editionRow.hidden = false;
+        Object.entries(product.editions).forEach(([edition, price]) => {
+          editionSelect.add(new Option(`${editionLabels[edition]} · ${(price / 100).toFixed(2).replace('.', ',')} €`, edition));
+        });
+        if (product.editions[requestedEdition]) editionSelect.value = requestedEdition;
+      }
+      const renderPrice = () => {
+        const basePrice = product.editions?.[editionSelect.value] || Math.round(Number(product.price.replace(',', '.')) * 100);
+        const activePrice = christmasCampaignActive && product.campaignPrice
+          ? Math.round(basePrice * Number(product.campaignPrice.replace(',', '.')) / Number(product.price.replace(',', '.')))
+          : basePrice;
+        const formatEuro = (cents) => (cents / 100).toFixed(2).replace('.', ',');
+        if (christmasCampaignActive && product.campaignPrice) {
+        document.getElementById('detail-order-form').classList.add('is-seasonal-offer');
+          priceWrap.innerHTML = `<del>${formatEuro(basePrice)} €</del><span class="sale-price seasonal-sale">${formatEuro(activePrice)}</span> <span>€</span><span class="detail-discount seasonal-detail-discount">VIANOCE −15 %</span>`;
+        } else if (!product.editions && product.originalPrice) {
+        priceWrap.innerHTML = `<del>${product.originalPrice} €</del><span class="sale-price">${product.price}</span> <span>€</span><span class="detail-discount">−20 %</span>`;
+        } else if (product.editions) {
+          priceWrap.innerHTML = `<span id="detail-price">${formatEuro(activePrice)}</span> <span>€</span>`;
+        } else {
+          document.getElementById('detail-price').textContent = product.price;
+        }
+        if (editionNote && product.editions) {
+          editionNote.textContent = editionSelect.value === 'academy'
+            ? 'Základná výbava na pravidelný tréning.'
+            : editionSelect.value === 'pro'
+              ? 'Vyššia úroveň materiálov a komfortu.'
+              : 'Najvyššia úroveň výbavy v ponuke.';
+        }
+      };
+      if (product.editions) {
+        editionSelect.addEventListener('change', renderPrice);
+        renderPrice();
+      } else if (product.campaignPrice && christmasCampaignActive) {
+        document.getElementById('detail-order-form').classList.add('is-seasonal-offer');
+        priceWrap.innerHTML = `<del>${product.price} €</del><span class="sale-price seasonal-sale">${product.campaignPrice}</span> <span>€</span><span class="detail-discount seasonal-detail-discount">VIANOCE −15 %</span>`;
+      } else if (product.originalPrice) {
+        priceWrap.innerHTML = `<del>${product.originalPrice} €</del><span class="sale-price">${product.price}</span> <span>€</span><span class="detail-discount">−20 %</span>`;
+      } else {
+        document.getElementById('detail-price').textContent = product.price;
+      }
+      document.getElementById('detail-description').textContent = product.description;
+      document.getElementById('detail-features').replaceChildren(...product.features.map((feature) => {
+        const item = document.createElement('li');
+        item.textContent = feature;
+        return item;
+      }));
+      orderProductInput.value = productId;
+      sizeSelect.add(new Option('Vyber veľkosť', '', true, true));
+      product.options.forEach((size) => sizeSelect.add(new Option(size === 'univerzalna' ? 'Univerzálna' : size, size)));
+      const requestedSize = query.get('velkost');
+      if (product.options.includes(requestedSize)) sizeSelect.value = requestedSize;
+      document.getElementById('detail-options-title').textContent = product.options.length === 1 && product.options[0] === 'univerzalna' ? 'UNIVERZÁLNA MOŽNOSŤ' : 'VEĽKOSTI NA VÝBER';
+      document.getElementById('detail-options-description').textContent = product.options.length === 1 && product.options[0] === 'univerzalna' ? 'Pre tento produkt je k dispozícii univerzálna možnosť.' : 'Vyber si veľkosť produktu.';
+      document.getElementById('detail-table-caption').textContent = `Veľkostné možnosti produktu ${product.name}`;
+      optionsBody.replaceChildren(...sizes.map((size) => {
+        const row = document.createElement('tr');
+        const sizeCell = document.createElement('th');
+        const availabilityCell = document.createElement('td');
+        sizeCell.scope = 'row';
+        sizeCell.textContent = size;
+        availabilityCell.textContent = 'Ukážková dostupnosť';
+        row.dataset.availabilitySize = product.options[sizes.indexOf(size)];
+        row.append(sizeCell, availabilityCell);
+        return row;
+      }));
+    }
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

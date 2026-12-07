@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vytvor osobnú darčekovú kartu GÓL 90. Vyber hodnotu, motív a pridaj vlastné venovanie.">
+  <title>Darčekové karty | GÓL 90</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Gól 90 – hlavná stránka"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 11 6 0 3 5-2 6h-7l-3-6 3-5Z M13 11 8 7 M19 11l5-4 M10 16H4 M22 16h6 M13 22l-3 4 M20 22l3 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></span><span class="brand-name">GÓL <span class="brand-light">90</span></span></a>
+      <nav class="main-nav" aria-label="Hlavná navigácia">
+        <a href="index.html">Domov</a>
+        <a href="hra.html">Hra</a>
+        <a href="detail.html">Produkt</a>
+        <a class="active" href="darcekove-karty.html" aria-current="page">Darčekové karty</a>
+        <a href="objednavka.html">Objednávka</a>
+      </nav>
+      <a class="header-cta" href="objednavka.html">Nakupovať <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="gift-page-main">
+    <p class="page-width gift-page-breadcrumbs"><a href="index.html">Domov</a><span aria-hidden="true">/</span> Darčekové karty</p>
+    <section class="gift-cards gift-cards-page" aria-labelledby="gift-cards-title">
+      <div class="page-width gift-cards-layout">
+        <div class="gift-cards-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Darčeková karta · GÓL 90</p>
+          <h1 id="gift-cards-title">DARUJ VÝBER.<br><span>TRAF SA DO ČIERNEHO.</span></h1>
+          <p>Keď nevieš, aký dres alebo veľkosť vybrať, nechaj rozhodnutie na fanúšikovi. Vyber hodnotu, motív a pridaj osobné venovanie.</p>
+          <ul class="gift-benefits">
+            <li><span aria-hidden="true">✓</span> Hodnota od 25 € do 100 €</li>
+            <li><span aria-hidden="true">✓</span> Tri motívy a okamžitý náhľad</li>
+            <li><span aria-hidden="true">✓</span> Vytlačiteľná karta s vlastným venovaním</li>
+            <li><span aria-hidden="true">✓</span> Karta sa správne pripočíta v košíku</li>
+          </ul>
+          <p class="gift-demo-note" id="gift-demo-note">Ukážkový obchod: karta sa uloží iba v tomto prehliadači. E-mail sa neodošle a platba sa nevykoná.</p>
+          <a class="gift-back-link" href="index.html#produkty">← Späť na výber produktov</a>
+        </div>
+        <div class="gift-card-builder">
+          <div class="gift-card-preview" id="gift-card-preview" data-gift-design="christmas" aria-live="polite" aria-label="Živý náhľad darčekovej karty">
+            <div class="gift-card-preview-top"><span class="gift-brand"><img src="gol90-mark.svg" alt=""><span>GÓL <b>90</b></span></span><span class="gift-edition" id="gift-preview-edition">VIANOČNÁ EDÍCIA</span></div>
+            <img class="gift-card-watermark" src="gol90-mark.svg" alt="">
+            <p class="gift-card-caption">DARČEKOVÁ KARTA PRE</p>
+            <strong class="gift-card-recipient" id="gift-preview-recipient">Meno obdarovaného</strong>
+            <strong class="gift-card-value" id="gift-preview-value">25 €</strong>
+            <p class="gift-card-message" id="gift-preview-message">Nech ti to padá!</p>
+            <span class="gift-card-footer">HRAJ SVOJE. FANDI NAPLNO.</span>
+          </div>
+          <form class="gift-card-form" id="gift-card-form" aria-describedby="gift-demo-note">
+            <fieldset class="gift-amounts">
+              <legend>1. Vyber hodnotu</legend>
+              <label><input type="radio" name="gift-amount" value="25" checked><span>25 €</span></label>
+              <label><input type="radio" name="gift-amount" value="50"><span>50 €</span></label>
+              <label><input type="radio" name="gift-amount" value="75"><span>75 €</span></label>
+              <label><input type="radio" name="gift-amount" value="100"><span>100 €</span></label>
+            </fieldset>
+            <fieldset class="gift-designs">
+              <legend>2. Vyber motív</legend>
+              <label><input type="radio" name="gift-design" value="christmas" checked><span>Vianoce</span></label>
+              <label><input type="radio" name="gift-design" value="matchday"><span>Zápasový deň</span></label>
+              <label><input type="radio" name="gift-design" value="retro"><span>Retro tribúna</span></label>
+            </fieldset>
+            <div class="gift-form-fields">
+              <div class="form-row"><label for="gift-recipient">3. Meno obdarovaného</label><input id="gift-recipient" name="recipient" type="text" autocomplete="off" maxlength="60" placeholder="Napr. Martin" required></div>
+              <div class="form-row"><label for="gift-email">E-mail obdarovaného</label><input id="gift-email" name="email" type="email" autocomplete="off" maxlength="254" placeholder="martin@example.sk" required></div>
+              <div class="form-row">
+                <label for="gift-message">Venovanie <span>(nepovinné)</span></label>
+                <textarea id="gift-message" name="message" maxlength="120" rows="2" placeholder="Nech ti to padá!" aria-describedby="gift-message-count"></textarea>
+                <div class="gift-message-tools">
+                  <div class="gift-message-suggestions" role="group" aria-label="Rýchle venovania">
+                    <button type="button" data-gift-message="Nech ti to padá!">Nech ti to padá!</button>
+                    <button type="button" data-gift-message="Na víťaznú sezónu!">Na víťaznú sezónu!</button>
+                    <button type="button" data-gift-message="Ďalší gól je tvoj!">Ďalší gól je tvoj!</button>
+                  </div>
+                  <small class="gift-char-count" id="gift-message-count" aria-live="polite">0 / 120</small>
+                </div>
+              </div>
+            </div>
+            <div class="gift-actions">
+              <button class="button button-lime gift-add-button" type="submit">Pridať kartu do košíka <span aria-hidden="true">＋</span></button>
+              <button class="button gift-print-button" id="gift-print-button" type="button" disabled>Vytlačiť náhľad <span aria-hidden="true">⎙</span></button>
+            </div>
+            <p class="gift-card-status" id="gift-card-status" role="status" aria-live="polite" hidden></p>
+            <a class="gift-cart-link" id="gift-cart-link" href="objednavka.html" hidden>Prejsť do košíka <span aria-hidden="true">↗</span></a>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-main page-width">
+      <div class="footer-brand"><a class="brand brand-footer" href="index.html" aria-label="Gól 90 – hlavná stránka"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 11 6 0 3 5-2 6h-7l-3-6 3-5Z M13 11 8 7 M19 11l5-4 M10 16H4 M22 16h6 M13 22l-3 4 M20 22l3 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></span><span class="brand-name">GÓL <span class="brand-light">90</span></span></a><p>Futbal patrí všetkým.<br>Hraj, fandi a ži naplno.</p></div>
+      <div class="footer-column"><h2>Rýchle odkazy</h2><a href="index.html#produkty">Produkty</a><a href="darcekove-karty.html">Darčekové karty</a><a href="index.html#sprievodca">Veľkosti a informácie</a><a href="index.html#recenzie">Recenzie</a></div>
+      <div class="footer-column"><h2>Nákup</h2><a href="objednavka.html">Objednávka</a><a href="index.html#faq">Časté otázky</a><a href="detail.html?produkt=real-madrid">Detail produktu</a></div>
+      <div class="footer-column hours-column"><h2>Informácie</h2><p class="footer-note">Ukážkový obchod: objednávky ani platby sa nespracúvajú. Údaje darčekovej karty zostanú len v tomto prehliadači; e-mail sa neodošle.</p></div>
+    </div>
+    <div class="footer-bottom"><div class="page-width footer-bottom-inner"><span>© 2026 GÓL 90. Všetky práva vyhradené.</span><span>HRAJ SVOJE. FANDI NAPLNO.</span></div></div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

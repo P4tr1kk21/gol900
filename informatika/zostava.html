@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Poskladaj si zápasovú výbavu v šatni GÓL 90 a pridaj celý outfit do košíka.">
+  <title>Zápasová šatňa | GÓL 90</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Gól 90 – hlavná stránka"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 11 6 0 3 5-2 6h-7l-3-6 3-5Z M13 11 8 7 M19 11l5-4 M10 16H4 M22 16h6 M13 22l-3 4 M20 22l3 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></span><span class="brand-name">GÓL <span class="brand-light">90</span></span></a>
+    <nav class="main-nav" aria-label="Hlavná navigácia"><a href="index.html">Domov</a><a class="active" href="zostava.html" aria-current="page">Zostava</a><a href="hra.html">Hra</a><a href="darcekove-karty.html">Darčekové karty</a><a href="objednavka.html">Objednávka</a></nav>
+    <a class="header-cta" href="index.html#produkty">Katalóg <span aria-hidden="true">↗</span></a>
+  </div></header>
+
+  <main class="page-width inner-page matchday-page">
+    <p class="breadcrumbs"><a href="index.html">Domov</a><span>/</span> Zápasová šatňa</p>
+    <section class="matchday-hero" aria-labelledby="matchday-title">
+      <div class="matchday-hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Šatňa GÓL 90 · Zostav si vlastný outfit</p>
+        <h1 id="matchday-title">TVOJ ZÁPAS.<br><span>TVOJA VÝBAVA.</span></h1>
+        <p>Vyber dres, kopačky a verziu, ktorá ti sedí. Náhľad aj cena sa menia priebežne — celú zostavu pridáš do košíka jedným klikom.</p>
+        <div class="matchday-steps" aria-label="Tri jednoduché kroky">
+          <span><b>01</b> VYBER</span><i aria-hidden="true"></i><span><b>02</b> DOLAĎ</span><i aria-hidden="true"></i><span><b>03</b> VYRAZ</span>
+        </div>
+      </div>
+      <div class="matchday-hero-mark" aria-hidden="true">
+        <span class="matchday-hero-ring"></span>
+        <span class="matchday-hero-number">90</span>
+        <span class="matchday-hero-caption">MINÚT<br>TVOJHO ZÁPASU</span>
+      </div>
+    </section>
+
+    <div class="matchday-workspace">
+      <form class="matchday-builder" id="matchday-builder">
+        <section class="matchday-stage" aria-labelledby="matchday-jersey-title">
+          <div class="matchday-stage-heading"><span>01</span><div><p>PRVÝ KÚSOK</p><h2 id="matchday-jersey-title">Vyber si dres</h2></div></div>
+          <div class="matchday-fields">
+            <div class="form-row"><label for="matchday-jersey">Model dresu</label><select id="matchday-jersey" name="jersey"><option value="real-madrid">Dres Real Madrid</option><option value="arsenal">Dres Arsenal</option><option value="training-jersey">Tréningový dres GÓL 90</option><option value="team-red-jersey">Dres Team Red</option><option value="retro-stripe-jersey">Dres Retro Stripe</option></select></div>
+            <div class="form-row"><label for="matchday-jersey-size">Veľkosť</label><select id="matchday-jersey-size" name="jersey-size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select></div>
+          </div>
+        </section>
+
+        <section class="matchday-stage" aria-labelledby="matchday-boots-title">
+          <div class="matchday-stage-heading"><span>02</span><div><p>PEVNÝ ZÁKLAD</p><h2 id="matchday-boots-title">Dolaď kopačky</h2></div></div>
+          <div class="matchday-fields">
+            <div class="form-row"><label for="matchday-boots">Model kopačiek</label><select id="matchday-boots" name="boots"><option value="nike-mercurial">Nike Mercurial · AG</option><option value="nike-tiempo">Nike Tiempo · FG</option><option value="adidas-copa-boots">Adidas Copa · FG</option><option value="adidas-speed-boots">Adidas Speed · FG</option><option value="nike-vapor-17-boots">Nike Mercurial Vapor 17 · FG</option><option value="nike-superfly-11-boots">Nike Mercurial Superfly 11 · FG</option><option value="nike-phantom-6-boots">Nike Phantom 6 · FG</option><option value="nike-tiempo-maestro-boots">Nike Tiempo Maestro · FG</option><option value="adidas-f50-hyperfast-boots">adidas F50 Hyperfast · FG</option><option value="adidas-predator-boots">adidas Predator · FG</option><option value="adidas-adipure-boots">adidas adiPURE · FG</option></select></div>
+            <div class="form-row"><label for="matchday-boots-size">Veľkosť EU</label><select id="matchday-boots-size" name="boots-size"></select></div>
+          </div>
+          <div class="matchday-edition-row">
+            <select id="matchday-edition" name="edicia" hidden>
+              <option value="academy" selected>Academy</option><option value="pro">Pro</option><option value="elite">Elite</option>
+            </select>
+            <fieldset class="edition-picker matchday-edition-picker" id="matchday-edition-picker">
+              <legend>VYBER ÚROVEŇ VÝBAVY</legend>
+              <div class="edition-options"></div>
+            </fieldset>
+          </div>
+        </section>
+
+        <section class="matchday-stage" aria-labelledby="matchday-extras-title">
+          <div class="matchday-stage-heading"><span>03</span><div><p>POSLEDNÉ DETAILY</p><h2 id="matchday-extras-title">Pridaj do tašky</h2></div></div>
+          <div class="matchday-extras">
+            <label class="matchday-addon"><input id="matchday-add-ball" type="checkbox"><span class="matchday-addon-check" aria-hidden="true">＋</span><span><strong>Tréningová lopta</strong><small>Na rozcvičku aj po zápase</small></span><b id="matchday-ball-price"></b></label>
+            <label class="matchday-addon"><input id="matchday-add-guards" type="checkbox"><span class="matchday-addon-check" aria-hidden="true">＋</span><span><strong>Chrániče holení</strong><small>Ochrana do každého súboja</small></span><b id="matchday-guards-price"></b></label>
+          </div>
+        </section>
+        <button class="button button-dark matchday-submit" type="submit">Pridať celú zostavu do košíka <span aria-hidden="true">↗</span></button>
+        <p class="matchday-status" id="matchday-status" role="status" aria-live="polite"></p>
+        <a class="matchday-cart-link" id="matchday-cart-link" href="objednavka.html" hidden>Upraviť zostavu v košíku <span aria-hidden="true">↗</span></a>
+      </form>
+
+      <aside class="matchday-preview" aria-labelledby="matchday-preview-title">
+        <div class="matchday-preview-topline"><span>GÓL 90 · KABÍNKA 01</span><span class="matchday-live"><i></i> PRIPRAVENÝ NA VÝKOP</span></div>
+        <div class="matchday-preview-scene">
+          <div class="matchday-scene-lines" aria-hidden="true"></div>
+          <div class="matchday-product-art">
+            <figure class="matchday-jersey-art"><img id="matchday-jersey-image" src="dres-real-madrid.png" alt=""><figcaption><small>TVOJ DRES</small><strong id="matchday-jersey-name">Dres Real Madrid</strong><span id="matchday-jersey-size-label">VEĽKOSŤ M</span></figcaption></figure>
+            <figure class="matchday-boots-art"><img id="matchday-boots-image" src="https://images.unsplash.com/photo-1620650663852-9ff13eb84d8f?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt=""><figcaption><small>KOPAČKY</small><strong id="matchday-boots-name">Nike Mercurial</strong><span id="matchday-edition-label">ACADEMY · EU 42</span></figcaption></figure>
+          </div>
+          <span class="matchday-ball-stamp" aria-hidden="true">G90</span>
+        </div>
+        <div class="matchday-preview-summary">
+          <div class="matchday-preview-heading"><div><p>TVÔJ ZÁPASOVÝ SET</p><h2 id="matchday-preview-title">Výbava na výkop</h2></div><span class="matchday-item-count" id="matchday-item-count">2 KÚSKY</span></div>
+          <ul class="matchday-summary-list" id="matchday-summary-list"></ul>
+          <div class="matchday-total"><span>SPOLU ZA ZOSTAVU</span><strong id="matchday-total">0,00 €</strong></div>
+          <p class="matchday-demo-note">Ukážková zostava · modelové rady podľa Unisportu, ilustrácie a ceny sú ukážkové.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main page-width">
+    <div class="footer-brand"><a class="brand brand-footer" href="index.html" aria-label="Gól 90 – hlavná stránka"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 11 6 0 3 5-2 6h-7l-3-6 3-5Z M13 11 8 7 M19 11l5-4 M10 16H4 M22 16h6 M13 22l-3 4 M20 22l3 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></span><span class="brand-name">GÓL <span class="brand-light">90</span></span></a><p>Futbal patrí všetkým.<br>Hraj, fandi a ži naplno.</p></div>
+    <div class="footer-column"><h2>Rýchle odkazy</h2><a href="index.html">Domov</a><a href="index.html#produkty">Produkty</a><a href="zostava.html">Zápasová šatňa</a><a href="objednavka.html">Košík</a></div>
+    <div class="footer-column"><h2>Informácie</h2><p class="footer-note">Ukážkový obchod: zostava sa ukladá iba do lokálneho košíka. Platba sa nevykoná.</p></div>
+  </div><div class="footer-bottom"><div class="page-width footer-bottom-inner"><span>© 2026 GÓL 90. Všetky práva vyhradené.</span><span>HRAJ SVOJE. FANDI NAPLNO.</span></div></div></footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Futbalová výbava a fanúšikovské kúsky v GÓL 90. Vyber si svoj ďalší zápasový outfit.">
+	<title>GÓL 90 | Futbalová výbava pre každého</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="header-inner">
+			<a class="brand" href="index.html" aria-label="Gól 90 – hlavná stránka"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 11 6 0 3 5-2 6h-7l-3-6 3-5Z M13 11 8 7 M19 11l5-4 M10 16H4 M22 16h6 M13 22l-3 4 M20 22l3 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></span><span class="brand-name">GÓL <span class="brand-light">90</span></span></a>
+			<nav class="main-nav" aria-label="Hlavná navigácia">
+				<a class="active" href="index.html" aria-current="page">Domov</a>
+				<a href="zostava.html">Zostava</a>
+				<a href="hra.html">Hra</a>
+				<a href="darcekove-karty.html">Darčekové karty</a>
+				<a href="objednavka.html">Objednávka</a>
+			</nav>
+			<div class="account-controls">
+				<details class="account-menu">
+				<summary class="header-cta">
+					<span class="account-avatar" id="profile-avatar" aria-hidden="true">G</span>
+					<span class="account-trigger-copy"><span class="account-trigger-kicker">MÔJ ÚČET</span><strong id="profile-trigger-label">Môj profil</strong></span>
+					<span class="account-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="m4 6 4 4 4-4"/></svg></span>
+				</summary>
+					<div class="account-panel">
+						<div class="profile-heading"><span class="profile-avatar-large" id="profile-panel-avatar" aria-hidden="true">G</span><div><strong id="profile-panel-name">Vitaj vo svojom profile</strong><small id="profile-panel-email">Hosťovský profil</small></div></div>
+						<p class="profile-local-note">Profil sa ukladá iba v tomto prehliadači. Heslo sa neukladá.</p>
+						<form class="profile-form" id="profile-form">
+							<div class="form-row"><label for="profile-name">Meno</label><input id="profile-name" name="name" type="text" autocomplete="name" placeholder="Tvoje meno" required></div>
+							<div class="form-row"><label for="profile-email">E-mail</label><input id="profile-email" name="email" type="email" autocomplete="email" placeholder="meno@email.sk" required></div>
+							<button class="button button-dark" type="submit">Uložiť profil</button>
+							<p class="profile-message" id="profile-message" role="status" hidden></p>
+						</form>
+						<section class="profile-order" aria-labelledby="profile-order-title">
+							<h3 id="profile-order-title">Posledná objednávka</h3>
+							<p id="profile-order-summary">Zatiaľ tu nemáš žiadnu objednávku.</p>
+							<div class="loyalty-card" aria-live="polite">
+								<span class="loyalty-card-mark" aria-hidden="true">★</span>
+								<span><strong>GÓL body</strong><small><b id="loyalty-points">0</b> bodov · 1 bod / 1 € · 100 = 5 € zľava</small></span>
+							</div>
+							<a href="objednavka.html">Prejsť do košíka <span aria-hidden="true">↗</span></a>
+						</section>
+					</div>
+				</details>
+			</div>
+		</div>
+	</header>
+	<div class="registration-modal" id="registracia">
+		<a class="registration-backdrop" href="#" aria-label="Zavrieť registračné okno"></a>
+		<section class="registration-panel" role="dialog" aria-modal="true" aria-labelledby="registration-title">
+			<div class="registration-heading">
+				<div><p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Pridaj sa ku GÓL 90</p><h2 id="registration-title">ZAREGISTRUJ SA.</h2></div>
+				<a class="registration-close" href="#" aria-label="Zavrieť registračné okno">×</a>
+			</div>
+			<form class="registration-form" action="registracia.html" method="get">
+				<div class="form-row"><label for="registration-name">Meno a priezvisko</label><input id="registration-name" type="text" autocomplete="name" placeholder="Napr. Martin Novák" required></div>
+				<div class="form-row"><label for="registration-email">E-mail</label><input id="registration-email" type="email" autocomplete="email" placeholder="martin@email.sk" required></div>
+				<div class="form-row"><label for="registration-password">Heslo</label><input id="registration-password" type="password" autocomplete="new-password" minlength="8" aria-describedby="password-requirements" placeholder="Aspoň 8 znakov" required><small id="password-requirements" class="field-help">Minimálne 8 znakov, aspoň jedno písmeno, číslo a špeciálny znak.</small></div>
+				<button class="button button-dark" type="submit">Zaregistrovať sa <span aria-hidden="true">↗</span></button>
+				<p class="registration-notice">Ukážkový profil uloží meno a e-mail iba do tohto prehliadača. Heslo sa neukladá.</p>
+			</form>
+		</section>
+	</div>
+	<main>
+		<section class="hero">
+			<img class="hero-image" src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=2000&q=85" alt="Futbalové ihrisko pripravené na zápas">
+			<div class="hero-shade"></div>
+			<div class="hero-ball-flight" aria-hidden="true">
+				<span class="hero-ball-trail"></span>
+				<svg class="hero-ball" viewBox="0 0 100 100" focusable="false">
+					<defs><radialGradient id="hero-ball-fill" cx="32%" cy="26%"><stop stop-color="#fff"></stop><stop offset="1" stop-color="#dfe7dd"></stop></radialGradient></defs>
+					<circle cx="50" cy="50" r="46" fill="url(#hero-ball-fill)" stroke="#d7f36a" stroke-width="1.5"></circle>
+					<path d="m50 33 15 11-6 18H41l-6-18z" fill="#164b3e" stroke="#f5f6f1" stroke-width="1.3" stroke-linejoin="round"></path>
+					<path d="M50 33 50 6l17 6 8 16-10 16zM35 44 21 31 10 39 7 54l15 9 19-1zM65 44l15-8 13 11-3 15-13 8-16-8zM41 62l-19 1-3 15 13 13 17 3 2-17zM59 62l-8 15 9 17 17-4 12-13-10-11z" fill="#0c312b" stroke="#f5f6f1" stroke-width="1.3" stroke-linejoin="round"></path>
+					<path d="m50 6 0 27m25-5-10 16m28 4-14 8M77 90 59 62M32 90l9-28M7 54l28-10" fill="none" stroke="#d7f36a" stroke-opacity=".72" stroke-width="1"></path>
+				</svg>
+			</div>
+			<div class="hero-content page-width">
+				<p class="eyebrow"><span class="eyebrow-line"></span> Výbava pre tvoju hru</p>
+				<h1>HRAJ SVOJE.<br><span>FANDI NAPLNO.</span></h1>
+				<p class="hero-copy">Od prvého výkopu až po posledný hvizd. Všetko, čo potrebuješ na ihrisku aj na tribúne.</p>
+				<a class="button button-lime" href="#produkty">Preskúmať kolekciu <span aria-hidden="true">↓</span></a>
+				<a class="hero-gift-link" href="darcekove-karty.html">Darovať darčekovú kartu <span aria-hidden="true">↘</span></a>
+			</div>
+			<p class="hero-index">01 <span></span> 12 / GÓL 90 PICKS</p>
+		</section>
+
+		<section class="christmas-campaign page-width" id="christmas-campaign" hidden aria-labelledby="christmas-campaign-title">
+			<div class="campaign-discount">−15<span>%</span></div>
+			<div class="campaign-copy">
+				<p>VIANOČNÁ FUTBALOVÁ AKCIA · DO 24. 12. 2026</p>
+				<h2 id="christmas-campaign-title">Daruj radosť. Ušetri na výbave.</h2>
+				<span>Vybrané dresy a kopačky. Zľava sa odpočíta automaticky v košíku.</span>
+			</div>
+			<a href="#produkty">Pozrieť ponuku <span aria-hidden="true">↘</span></a>
+		</section>
+
+		<section class="trust-band" aria-label="Dôvera a výhody">
+			<div class="page-width trust-band-inner">
+				<div class="trust-stat">
+					<strong>Ukážka</strong>
+					<span>ilustračné recenzie</span>
+				</div>
+				<div class="trust-stat">
+					<strong>2–4 dni</strong>
+					<span>orientačné doručenie</span>
+				</div>
+				<div class="trust-stat">
+					<strong>Lokálne</strong>
+					<span>uložené v prehliadači</span>
+				</div>
+				<div class="trust-stat">
+					<strong>Bez platby</strong>
+					<span>žiadna skutočná transakcia</span>
+				</div>
+			</div>
+		</section>
+		<div class="promo-carousel" id="promo-carousel" role="region" aria-roledescription="karusel" aria-label="Ponuky GÓL 90">
+			<section class="gift-teaser promo-slide is-active" data-promo-slide="gift" role="group" aria-roledescription="snímka" aria-label="Darčeková karta">
+				<div class="page-width gift-teaser-inner">
+					<div class="gift-teaser-copy">
+						<p class="eyebrow"><span class="eyebrow-line"></span> Darček, ktorý si vyberie sám</p>
+						<h2>FUTBALOVÁ RADOSŤ<br><span>NA JEDEN KLIK.</span></h2>
+						<p>Vytvor osobnú darčekovú kartu s vlastným motívom a venovaním.</p>
+						<a class="button button-lime" href="darcekove-karty.html">Vytvoriť darčekovú kartu <span aria-hidden="true">↗</span></a>
+					</div>
+					<a class="gift-teaser-art" href="darcekove-karty.html" aria-label="Vytvoriť darčekovú kartu GÓL 90">
+						<span class="gift-teaser-brand"><img src="gol90-mark.svg" alt=""><span>GÓL <b>90</b></span></span>
+						<span class="gift-teaser-value">25–100 €</span>
+						<span class="gift-teaser-caption">VIANOČNÁ EDÍCIA · DIGITÁLNA KARTA</span>
+						<img class="gift-teaser-watermark" src="gol90-mark.svg" alt="">
+					</a>
+				</div>
+			</section>
+			<section class="gift-teaser promo-slide promo-slide-campaign" data-promo-slide="campaign" role="group" aria-roledescription="snímka" aria-label="Vianočná akcia" hidden>
+				<div class="page-width gift-teaser-inner">
+					<div class="gift-teaser-copy">
+						<p class="eyebrow"><span class="eyebrow-line"></span> Vianočná futbalová akcia · do 24. 12. 2026</p>
+						<h2>VÝBAVA, KTORÁ<br><span>POTEŠÍ POD STROMČEKOM.</span></h2>
+						<p>Ušetri 15 % na vybraných dresoch a kopačkách. Zľava sa odpočíta automaticky v košíku.</p>
+						<a class="button button-dark" href="#christmas-campaign">Zobraziť vianočnú akciu <span aria-hidden="true">↗</span></a>
+					</div>
+					<a class="gift-teaser-art campaign-teaser-art" href="#christmas-campaign" aria-label="Zobraziť vianočnú akciu na dresy a kopačky">
+						<span class="gift-teaser-brand"><img src="gol90-mark.svg" alt=""><span>GÓL <b>90</b></span></span>
+						<span class="gift-teaser-value">−15%</span>
+						<span class="gift-teaser-caption">VYBRANÉ DRESY · KOPAČKY</span>
+						<img class="gift-teaser-watermark" src="gol90-mark.svg" alt="">
+					</a>
+				</div>
+			</section>
+			<div class="promo-controls" role="group" aria-label="Ovládanie ponúk">
+				<div class="promo-choices" role="group" aria-label="Vybrať ponuku">
+					<button class="promo-choice is-active" type="button" data-promo-go="0" aria-label="Zobraziť darčekovú kartu" aria-current="true"><span class="promo-choice-number" aria-hidden="true">01</span><span>Darčeková karta</span></button>
+					<button class="promo-choice" type="button" data-promo-go="1" aria-label="Zobraziť vianočnú akciu"><span class="promo-choice-number" aria-hidden="true">02</span><span>Vianočná akcia</span></button>
+				</div>
+				<button class="promo-toggle" type="button" data-promo-toggle aria-label="Pozastaviť automatické prepínanie" aria-pressed="false">
+					<svg class="promo-icon-pause" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 4h3.5v12H5zm6.5 0H15v12h-3.5z"/></svg>
+					<svg class="promo-icon-play" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3.5v13L16 10z"/></svg>
+				</button>
+			</div>
+		</div>
+		<section class="quick-links page-width" aria-label="Vyber podľa potreby">
+			<div class="quick-links-heading">
+				<div><p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Rýchly výber</p><h2>ZAČNI TU.</h2></div>
+				<p>Obľúbené kúsky na ihrisko aj tribúnu. Kliknutím otvoríš detail produktu.</p>
+			</div>
+			<div class="quick-link-grid">
+				<a href="detail.html?produkt=real-madrid" class="quick-link-item">
+					<span class="quick-label">Dresy</span>
+					<strong>Dres Real Madrid</strong>
+					<span class="quick-link-action">Zobraziť produkt <span aria-hidden="true">↗</span></span>
+				</a>
+				<a href="detail.html?produkt=nike-mercurial" class="quick-link-item">
+					<span class="quick-label">Kopačky</span>
+					<strong>Nike Mercurial</strong>
+					<span class="quick-link-action">Zobraziť produkt <span aria-hidden="true">↗</span></span>
+				</a>
+				<a href="detail.html?produkt=adidas-ball" class="quick-link-item">
+					<span class="quick-label">Lopty</span>
+					<strong>Lopta Adidas</strong>
+					<span class="quick-link-action">Zobraziť produkt <span aria-hidden="true">↗</span></span>
+				</a>
+				<a href="detail.html?produkt=gloves" class="quick-link-item">
+					<span class="quick-label">Brankárska výbava</span>
+					<strong>Brankárske rukavice</strong>
+					<span class="quick-link-action">Zobraziť produkt <span aria-hidden="true">↗</span></span>
+				</a>
+			</div>
+		</section>
+		<section class="boot-finder page-width" id="poradca-kopacky" aria-labelledby="boot-finder-title">
+			<div class="boot-finder-copy">
+				<p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Rýchly poradca</p>
+				<h2 id="boot-finder-title">NÁJDI SI SVOJE <span>KOPAČKY.</span></h2>
+				<p>Vyber povrch, štýl hry a rozpočet. Ukážeme ti modely, ktoré najlepšie sedia tvojmu výberu.</p>
+				<p class="demo-note">Odporúčania sú orientačné a vychádzajú z údajov v tomto ukážkovom obchode.</p>
+			</div>
+			<form class="boot-finder-form" id="boot-finder-form">
+				<div class="form-row"><label for="boot-surface">Na akom povrchu hráš?</label><select id="boot-surface" name="surface"><option value="grass">Prírodná tráva</option><option value="artificial">Umelá tráva</option><option value="either">Rôzne povrchy</option></select></div>
+				<div class="form-row"><label for="boot-style">Čo je pre teba dôležité?</label><select id="boot-style" name="style"><option value="speed">Rýchlosť a ľahkosť</option><option value="control">Kontrola a pohodlie</option><option value="any">Univerzálny výber</option></select></div>
+				<div class="form-row"><label for="boot-budget">Rozpočet</label><select id="boot-budget" name="budget"><option value="80">Do 80 €</option><option value="100" selected>Do 100 €</option><option value="130">Do 130 €</option></select></div>
+				<button class="button button-dark" type="submit">Nájsť kopačky <span aria-hidden="true">↗</span></button>
+				<div class="boot-finder-results" id="boot-finder-results" aria-live="polite" hidden></div>
+			</form>
+		</section>
+		<section class="catalog page-width" id="produkty">
+			<div class="section-heading">
+				<div><p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Vybrané pre fanúšikov</p><h2>VÝBAVA NA <span>HRU.</span></h2></div>
+				<p class="section-note">Dresy, kopačky aj fanúšikovské doplnky. Nové modelové rady podľa ponuky Unisportu; ilustrácie a ceny sú ukážkové.</p>
+			</div>
+			<div class="catalog-search">
+				<label for="catalog-search-input">Hľadať produkt</label>
+				<input id="catalog-search-input" type="search" placeholder="Napr. dres, kopačky alebo lopta" autocomplete="off">
+				<p id="catalog-search-status" aria-live="polite"></p>
+			</div>
+			<div class="catalog-tools">
+				<div class="catalog-categories" role="group" aria-label="Filtrovať produkty podľa kategórie">
+					<button class="catalog-filter is-active" type="button" data-catalog-category="all" aria-pressed="true">Všetko</button>
+					<button class="catalog-filter" type="button" data-catalog-category="jerseys" aria-pressed="false">Dresy</button>
+					<button class="catalog-filter" type="button" data-catalog-category="boots" aria-pressed="false">Kopačky</button>
+					<button class="catalog-filter" type="button" data-catalog-category="balls" aria-pressed="false">Lopty</button>
+					<button class="catalog-filter" type="button" data-catalog-category="accessories" aria-pressed="false">Doplnky</button>
+					<button class="catalog-filter" type="button" data-catalog-category="favorites" aria-pressed="false">♥ Obľúbené</button>
+				</div>
+				<div class="catalog-sort">
+					<label for="catalog-sort">Zoradiť</label>
+					<select id="catalog-sort">
+						<option value="default">Odporúčané</option>
+						<option value="price-ascending">Cena: od najnižšej</option>
+						<option value="price-descending">Cena: od najvyššej</option>
+						<option value="name">Názov: A – Z</option>
+					</select>
+					<button class="catalog-reset" id="catalog-reset" type="button" hidden>Zrušiť filtre</button>
+				</div>
+			</div>
+			<div class="compare-toolbar" id="compare-toolbar" hidden>
+				<p><strong id="compare-count">0</strong><span id="compare-label"> produktov vybraných na porovnanie</span><small>Vyber aspoň dva produkty, najviac tri.</small></p>
+				<div><button class="button button-dark" id="compare-open" type="button" disabled>Porovnať výber <span aria-hidden="true">↗</span></button><button class="compare-clear" id="compare-clear" type="button">Vymazať</button></div>
+			</div>
+			<div class="product-grid">
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=real-madrid"><img src="dres-real-madrid.png" alt="Biely domáci dres Real Madrid s čiernymi a zlatými detailmi"><span class="product-tag">FANÚŠIK</span></a>
+					<div class="product-info"><div><h3>Dres Real Madrid</h3><p>Domáca edícia · 2025/26</p></div><strong>79,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#real-madrid" method="get"><input type="hidden" name="produkt" value="real-madrid"><fieldset class="size-options"><legend>Veľkosť</legend><label><input type="radio" name="velkost" value="S" required><span>S</span></label><label><input type="radio" name="velkost" value="M"><span>M</span></label><label><input type="radio" name="velkost" value="L"><span>L</span></label><label><input type="radio" name="velkost" value="XL"><span>XL</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=real-madrid">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=nike-mercurial"><img src="https://images.unsplash.com/photo-1620650663852-9ff13eb84d8f?auto=format&fit=crop&w=900&q=80" alt="Bielo-červené futbalové kopačky Nike"><span class="product-tag">NA IHRISKO</span></a>
+					<div class="product-info"><div><h3>Nike Mercurial</h3><p>Kopačky · AG podrážka</p></div><strong>119,00 €</strong></div>
+					<form class="product-choice" action="objednavka.html#nike-mercurial" method="get"><input type="hidden" name="produkt" value="nike-mercurial"><div class="form-row boot-edition-choice">					<label for="edition-nike-mercurial">Verzia</label><select id="edition-nike-mercurial" name="edicia" aria-label="Verzia kopačiek Nike Mercurial"><option value="academy">Academy</option><option value="pro">Pro</option><option value="elite">Elite</option></select></div><fieldset class="size-options"><legend>Veľkosť (EU)</legend><label><input type="radio" name="velkost" value="39" required><span>39</span></label><label><input type="radio" name="velkost" value="40"><span>40</span></label><label><input type="radio" name="velkost" value="41"><span>41</span></label><label><input type="radio" name="velkost" value="42"><span>42</span></label><label><input type="radio" name="velkost" value="43"><span>43</span></label><label><input type="radio" name="velkost" value="44"><span>44</span></label><label><input type="radio" name="velkost" value="45"><span>45</span></label><label><input type="radio" name="velkost" value="46"><span>46</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=nike-mercurial">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=adidas-ball"><img src="https://images.unsplash.com/photo-1783957470909-22b674cae704?auto=format&fit=crop&w=900&q=80" alt="Futbalová lopta Adidas v tráve"><span class="product-tag">VEĽKOSŤ 5</span><span class="discount-tag">−20 %</span></a>
+					<div class="product-info"><div><h3>Lopta Adidas</h3><p>Tréningová · veľkosť 5</p></div><strong class="sale-price"><del>34,90 €</del><span>27,92 €</span></strong></div>
+					<form class="product-choice" action="objednavka.html#adidas-ball" method="get"><input type="hidden" name="produkt" value="adidas-ball"><fieldset class="size-options"><legend>Veľkosť lopty</legend><label><input type="radio" name="velkost" value="5" required><span>5</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=adidas-ball">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=gloves"><img src="https://images.unsplash.com/photo-1632072820781-79f3a064f640?auto=format&fit=crop&w=900&q=80" alt="Brankárska rukavica na futbalovom ihrisku"><span class="product-tag">BRANKÁR</span><span class="discount-tag">−20 %</span></a>
+					<div class="product-info"><div><h3>Brankárske rukavice</h3><p>Grip Pro · latexová dlaň</p></div><strong class="sale-price"><del>49,90 €</del><span>39,92 €</span></strong></div>
+					<form class="product-choice" action="objednavka.html#gloves" method="get"><input type="hidden" name="produkt" value="gloves"><fieldset class="size-options"><legend>Veľkosť</legend><label><input type="radio" name="velkost" value="7" required><span>7</span></label><label><input type="radio" name="velkost" value="8"><span>8</span></label><label><input type="radio" name="velkost" value="9"><span>9</span></label><label><input type="radio" name="velkost" value="10"><span>10</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=gloves">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=scarf"><img src="sal-slovensko.png" alt="Bielo-modro-červený fanúšikovský šál Slovenska"><span class="product-tag">SLOVENSKO</span></a>
+					<div class="product-info"><div><h3>Šál Slovensko</h3><p>Fanúšikovský · obojstranný</p></div><strong>18,50 €</strong></div>
+					<form class="product-choice" action="objednavka.html#scarf" method="get"><input type="hidden" name="produkt" value="scarf"><fieldset class="size-options"><legend>Veľkosť</legend><label><input type="radio" name="velkost" value="univerzalna" required><span>Univerzálna</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=scarf">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=sports-bag"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80" alt="Priestranný športový batoh na cestu za zápasom"><span class="product-tag">NA CESTY</span></a>
+					<div class="product-info"><div><h3>Športová taška</h3><p>GÓL 90 Team · 35 l</p></div><strong>42,00 €</strong></div>
+					<form class="product-choice" action="objednavka.html#sports-bag" method="get"><input type="hidden" name="produkt" value="sports-bag"><fieldset class="size-options"><legend>Veľkosť</legend><label><input type="radio" name="velkost" value="univerzalna" required><span>Univerzálna</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=sports-bag">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=arsenal"><img src="https://images.unsplash.com/photo-1577212017184-80cc0da11082?auto=format&fit=crop&w=900&q=80" alt="Červeno-biely futbalový dres Arsenal"><span class="product-tag">NOVINKA</span></a>
+					<div class="product-info"><div><h3>Dres Arsenal</h3><p>Fanúšikovská edícia · 2026</p></div><strong>69,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#arsenal" method="get"><input type="hidden" name="produkt" value="arsenal"><fieldset class="size-options"><legend>Veľkosť</legend><label><input type="radio" name="velkost" value="S" required><span>S</span></label><label><input type="radio" name="velkost" value="M"><span>M</span></label><label><input type="radio" name="velkost" value="L"><span>L</span></label><label><input type="radio" name="velkost" value="XL"><span>XL</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=arsenal">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=nike-tiempo"><img src="https://images.unsplash.com/photo-1620650663852-9ff13eb84d8f?auto=format&fit=crop&w=900&q=80" alt="Futbalové kopačky Nike na ihrisku"><span class="product-tag">NA IHRISKO</span></a>
+					<div class="product-info"><div><h3>Nike Tiempo</h3><p>Kopačky · FG podrážka</p></div><strong>99,00 €</strong></div>
+					<form class="product-choice" action="objednavka.html#nike-tiempo" method="get"><input type="hidden" name="produkt" value="nike-tiempo"><div class="form-row boot-edition-choice"><label>Verzia</label><select name="edicia" aria-label="Verzia kopačiek Nike Tiempo"><option value="academy">Academy</option><option value="pro">Pro</option><option value="elite">Elite</option></select></div><fieldset class="size-options"><legend>Veľkosť (EU)</legend><label><input type="radio" name="velkost" value="39" required><span>39</span></label><label><input type="radio" name="velkost" value="40"><span>40</span></label><label><input type="radio" name="velkost" value="41"><span>41</span></label><label><input type="radio" name="velkost" value="42"><span>42</span></label><label><input type="radio" name="velkost" value="43"><span>43</span></label><label><input type="radio" name="velkost" value="44"><span>44</span></label><label><input type="radio" name="velkost" value="45"><span>45</span></label><label><input type="radio" name="velkost" value="46"><span>46</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=nike-tiempo">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=match-ball"><img src="match-pro-ball.png" alt="Biela zápasová lopta Adidas s červenými a žltými detailmi"><span class="product-tag">ZÁPASOVÁ</span></a>
+					<div class="product-info"><div><h3>Lopta Match Pro</h3><p>Zápasová · veľkosť 5</p></div><strong>39,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#match-ball" method="get"><input type="hidden" name="produkt" value="match-ball"><fieldset class="size-options"><legend>Veľkosť lopty</legend><label><input type="radio" name="velkost" value="5" required><span>5</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=match-ball">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=shin-guards"><img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Cresento_shin_pad.png" alt="Futbalový chránič holene"><span class="product-tag">OCHRANA</span><span class="product-image-credit">Sanjivn10 · CC BY-SA 4.0</span></a>
+					<div class="product-info"><div><h3>Chrániče Pro Shield</h3><p>Ľahká ochrana · nastaviteľné</p></div><strong>24,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#shin-guards" method="get"><input type="hidden" name="produkt" value="shin-guards"><fieldset class="size-options"><legend>Veľkosť</legend><label><input type="radio" name="velkost" value="S" required><span>S</span></label><label><input type="radio" name="velkost" value="M"><span>M</span></label><label><input type="radio" name="velkost" value="L"><span>L</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=shin-guards">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=training-jersey"><img src="treningovy-dres.png" alt="Čierny vzorovaný tréningový dres Adidas"><span class="product-tag">TRÉNING</span></a>
+					<div class="product-info"><div><h3>Tréningový dres GÓL 90</h3><p>Ľahký materiál · rýchloschnúci</p></div><strong>34,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#training-jersey" method="get"><input type="hidden" name="produkt" value="training-jersey"><fieldset class="size-options"><legend>Veľkosť</legend><label><input type="radio" name="velkost" value="S" required><span>S</span></label><label><input type="radio" name="velkost" value="M"><span>M</span></label><label><input type="radio" name="velkost" value="L"><span>L</span></label><label><input type="radio" name="velkost" value="XL"><span>XL</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=training-jersey">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=matchday-bottle"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=80" alt="Fľaša na vodu na športový tréning"><span class="product-tag">DOPLNKY</span></a>
+					<div class="product-info"><div><h3>Fľaša Matchday</h3><p>Športová · objem 750 ml</p></div><strong>12,50 €</strong></div>
+					<form class="product-choice" action="objednavka.html#matchday-bottle" method="get"><input type="hidden" name="produkt" value="matchday-bottle"><fieldset class="size-options"><legend>Veľkosť</legend><label><input type="radio" name="velkost" value="univerzalna" required><span>Univerzálna</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=matchday-bottle">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=team-red-jersey"><img src="https://images.unsplash.com/photo-1772474659559-7d009fef11df?auto=format&fit=crop&w=900&q=80" alt="Červené futbalové dresy zavesené v šatni"><span class="product-tag">NOVINKA</span></a>
+					<div class="product-info"><div><h3>Dres Team Red</h3><p>Fanúšikovský · červený</p></div><strong>74,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#team-red-jersey" method="get"><input type="hidden" name="produkt" value="team-red-jersey"><fieldset class="size-options"><legend>Veľkosť</legend><label><input type="radio" name="velkost" value="S" required><span>S</span></label><label><input type="radio" name="velkost" value="M"><span>M</span></label><label><input type="radio" name="velkost" value="L"><span>L</span></label><label><input type="radio" name="velkost" value="XL"><span>XL</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=team-red-jersey">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=retro-stripe-jersey"><img src="https://images.unsplash.com/photo-1616124619460-ff4ed8f4683c?auto=format&fit=crop&w=900&q=80" alt="Pruhovaný červeno-bielo-čierny športový dres"><span class="product-tag">RETRO ŠTÝL</span></a>
+					<div class="product-info"><div><h3>Dres Retro Stripe</h3><p>Pruhovaný · pohodlný strih</p></div><strong>64,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#retro-stripe-jersey" method="get"><input type="hidden" name="produkt" value="retro-stripe-jersey"><fieldset class="size-options"><legend>Veľkosť</legend><label><input type="radio" name="velkost" value="S" required><span>S</span></label><label><input type="radio" name="velkost" value="M"><span>M</span></label><label><input type="radio" name="velkost" value="L"><span>L</span></label><label><input type="radio" name="velkost" value="XL"><span>XL</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=retro-stripe-jersey">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=adidas-copa-boots"><img src="https://images.unsplash.com/photo-1511886929837-354d827aae26?auto=format&fit=crop&w=900&q=80" alt="Čierne futbalové kopačky Adidas pri lopte na tráve"><span class="product-tag">KOPAČKY · FG</span></a>
+					<div class="product-info"><div><h3>Adidas Copa</h3><p>Kožený vzhľad · FG podrážka</p></div><strong>89,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#adidas-copa-boots" method="get"><input type="hidden" name="produkt" value="adidas-copa-boots"><div class="form-row boot-edition-choice"><label>Verzia</label><select name="edicia" aria-label="Verzia kopačiek Adidas Copa"><option value="academy">Academy</option><option value="pro">Pro</option><option value="elite">Elite</option></select></div><fieldset class="size-options"><legend>Veľkosť (EU)</legend><label><input type="radio" name="velkost" value="39" required><span>39</span></label><label><input type="radio" name="velkost" value="40"><span>40</span></label><label><input type="radio" name="velkost" value="41"><span>41</span></label><label><input type="radio" name="velkost" value="42"><span>42</span></label><label><input type="radio" name="velkost" value="43"><span>43</span></label><label><input type="radio" name="velkost" value="44"><span>44</span></label><label><input type="radio" name="velkost" value="45"><span>45</span></label><label><input type="radio" name="velkost" value="46"><span>46</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=adidas-copa-boots">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=adidas-speed-boots"><img src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=900&q=80" alt="Pár oranžových futbalových kopačiek Adidas"><span class="product-tag">KOPAČKY · FG</span></a>
+					<div class="product-info"><div><h3>Adidas Speed</h3><p>Ľahká konštrukcia · FG</p></div><strong>99,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#adidas-speed-boots" method="get"><input type="hidden" name="produkt" value="adidas-speed-boots"><div class="form-row boot-edition-choice"><label>Verzia</label><select name="edicia" aria-label="Verzia kopačiek Adidas Speed"><option value="academy">Academy</option><option value="pro">Pro</option><option value="elite">Elite</option></select></div><fieldset class="size-options"><legend>Veľkosť (EU)</legend><label><input type="radio" name="velkost" value="39" required><span>39</span></label><label><input type="radio" name="velkost" value="40"><span>40</span></label><label><input type="radio" name="velkost" value="41"><span>41</span></label><label><input type="radio" name="velkost" value="42"><span>42</span></label><label><input type="radio" name="velkost" value="43"><span>43</span></label><label><input type="radio" name="velkost" value="44"><span>44</span></label><label><input type="radio" name="velkost" value="45"><span>45</span></label><label><input type="radio" name="velkost" value="46"><span>46</span></label></fieldset><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=adidas-speed-boots">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=nike-vapor-17-boots"><img src="https://images.unsplash.com/photo-1451256656121-9ffc0c898a49?auto=format&fit=crop&w=900&q=80" alt="Červenooranžová futbalová kopačka pri hre na tráve"><span class="product-tag">RÝCHLOSŤ · FG</span><span class="product-image-credit">Referenčná foto · Unsplash</span></a>
+					<div class="product-info"><div><h3>Nike Mercurial Vapor 17</h3><p>Ľahký strih · pevný povrch</p></div><strong>119,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#nike-vapor-17-boots" method="get"><input type="hidden" name="produkt" value="nike-vapor-17-boots"><div class="form-row boot-edition-choice"><label>Verzia</label><select name="edicia" aria-label="Verzia kopačiek Nike Mercurial Vapor 17"><option value="academy">Academy</option><option value="pro">Pro</option><option value="elite">Elite</option></select></div><div class="form-row"><label for="size-nike-vapor-17">Veľkosť (EU)</label><select id="size-nike-vapor-17" name="velkost"><option>39</option><option>40</option><option>41</option><option selected>42</option><option>43</option><option>44</option><option>45</option><option>46</option></select></div><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=nike-vapor-17-boots">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=nike-superfly-11-boots"><img src="https://images.unsplash.com/photo-1768696082140-e042cf8223e7?auto=format&fit=crop&w=900&q=80" alt="Čierna futbalová kopačka s modrými detailmi"><span class="product-tag">RÝCHLOSŤ · FG</span><span class="product-image-credit">Referenčná foto · Unsplash</span></a>
+					<div class="product-info"><div><h3>Nike Mercurial Superfly 11</h3><p>Členkový strih · pevný povrch</p></div><strong>124,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#nike-superfly-11-boots" method="get"><input type="hidden" name="produkt" value="nike-superfly-11-boots"><div class="form-row boot-edition-choice"><label>Verzia</label><select name="edicia" aria-label="Verzia kopačiek Nike Mercurial Superfly 11"><option value="academy">Academy</option><option value="pro">Pro</option><option value="elite">Elite</option></select></div><div class="form-row"><label for="size-nike-superfly-11">Veľkosť (EU)</label><select id="size-nike-superfly-11" name="velkost"><option>39</option><option>40</option><option>41</option><option selected>42</option><option>43</option><option>44</option><option>45</option><option>46</option></select></div><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=nike-superfly-11-boots">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=nike-phantom-6-boots"><img src="https://images.unsplash.com/photo-1597274707167-0c880e6c72d0?auto=format&fit=crop&w=900&q=80" alt="Biele futbalové kopačky s ružovými detailmi"><span class="product-tag">KONTROLA · FG</span><span class="product-image-credit">Referenčná foto · Unsplash</span></a>
+					<div class="product-info"><div><h3>Nike Phantom 6</h3><p>Cit pre loptu · pevný povrch</p></div><strong>119,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#nike-phantom-6-boots" method="get"><input type="hidden" name="produkt" value="nike-phantom-6-boots"><div class="form-row boot-edition-choice"><label>Verzia</label><select name="edicia" aria-label="Verzia kopačiek Nike Phantom 6"><option value="academy">Academy</option><option value="pro">Pro</option><option value="elite">Elite</option></select></div><div class="form-row"><label for="size-nike-phantom-6">Veľkosť (EU)</label><select id="size-nike-phantom-6" name="velkost"><option>39</option><option>40</option><option>41</option><option selected>42</option><option>43</option><option>44</option><option>45</option><option>46</option></select></div><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=nike-phantom-6-boots">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=nike-tiempo-maestro-boots"><img src="https://images.unsplash.com/photo-1674023797418-5df05e00b6cd?auto=format&fit=crop&w=900&q=80" alt="Modrá futbalová kopačka s limetkovými detailmi"><span class="product-tag">KONTROLA · FG</span><span class="product-image-credit">Referenčná foto · Unsplash</span></a>
+					<div class="product-info"><div><h3>Nike Tiempo Maestro</h3><p>Klasický dotyk · pevný povrch</p></div><strong>109,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#nike-tiempo-maestro-boots" method="get"><input type="hidden" name="produkt" value="nike-tiempo-maestro-boots"><div class="form-row boot-edition-choice"><label>Verzia</label><select name="edicia" aria-label="Verzia kopačiek Nike Tiempo Maestro"><option value="academy">Academy</option><option value="pro">Pro</option><option value="elite">Elite</option></select></div><div class="form-row"><label for="size-nike-tiempo-maestro">Veľkosť (EU)</label><select id="size-nike-tiempo-maestro" name="velkost"><option>39</option><option>40</option><option>41</option><option selected>42</option><option>43</option><option>44</option><option>45</option><option>46</option></select></div><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=nike-tiempo-maestro-boots">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=adidas-f50-hyperfast-boots"><img src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=900&q=80" alt="Oranžové futbalové kopačky adidas na ihrisku"><span class="product-tag">RÝCHLOSŤ · FG</span><span class="product-image-credit">Referenčná foto · Unsplash</span></a>
+					<div class="product-info"><div><h3>adidas F50 Hyperfast</h3><p>Ľahký profil · pevný povrch</p></div><strong>119,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#adidas-f50-hyperfast-boots" method="get"><input type="hidden" name="produkt" value="adidas-f50-hyperfast-boots"><div class="form-row boot-edition-choice"><label>Verzia</label><select name="edicia" aria-label="Verzia kopačiek adidas F50 Hyperfast"><option value="academy">Academy</option><option value="pro">Pro</option><option value="elite">Elite</option></select></div><div class="form-row"><label for="size-adidas-f50">Veľkosť (EU)</label><select id="size-adidas-f50" name="velkost"><option>39</option><option>40</option><option>41</option><option selected>42</option><option>43</option><option>44</option><option>45</option><option>46</option></select></div><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=adidas-f50-hyperfast-boots">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=adidas-predator-boots"><img src="https://images.unsplash.com/photo-1545290211-eab92ace93ea?auto=format&fit=crop&w=900&q=80" alt="Červeno-čierna futbalová kopačka na bielom pozadí"><span class="product-tag">KONTROLA · FG</span><span class="product-image-credit">Referenčná foto · Unsplash</span></a>
+					<div class="product-info"><div><h3>adidas Predator</h3><p>Istota pri práci s loptou</p></div><strong>119,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#adidas-predator-boots" method="get"><input type="hidden" name="produkt" value="adidas-predator-boots"><div class="form-row boot-edition-choice"><label>Verzia</label><select name="edicia" aria-label="Verzia kopačiek adidas Predator"><option value="academy">Academy</option><option value="pro">Pro</option><option value="elite">Elite</option></select></div><div class="form-row"><label for="size-adidas-predator">Veľkosť (EU)</label><select id="size-adidas-predator" name="velkost"><option>39</option><option>40</option><option>41</option><option selected>42</option><option>43</option><option>44</option><option>45</option><option>46</option></select></div><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=adidas-predator-boots">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+				<article class="product-card">
+					<a class="product-image" href="detail.html?produkt=adidas-adipure-boots"><img src="https://images.unsplash.com/photo-1684355414454-ed132f6c41cd?auto=format&fit=crop&w=900&q=80" alt="Pár svetlých futbalových kopačiek na tmavom pozadí"><span class="product-tag">KLASIKA · FG</span><span class="product-image-credit">Referenčná foto · Unsplash</span></a>
+					<div class="product-info"><div><h3>adidas adiPURE</h3><p>Klasický strih · pevný povrch</p></div><strong>129,90 €</strong></div>
+					<form class="product-choice" action="objednavka.html#adidas-adipure-boots" method="get"><input type="hidden" name="produkt" value="adidas-adipure-boots"><div class="form-row boot-edition-choice"><label>Verzia</label><select name="edicia" aria-label="Verzia kopačiek adidas adiPURE"><option value="academy">Academy</option><option value="pro">Pro</option><option value="elite">Elite</option></select></div><div class="form-row"><label for="size-adidas-adipure">Veľkosť (EU)</label><select id="size-adidas-adipure" name="velkost"><option>39</option><option>40</option><option>41</option><option selected>42</option><option>43</option><option>44</option><option>45</option><option>46</option></select></div><button class="product-link product-order" type="submit">Vybrať produkt <span aria-hidden="true">↗</span></button></form>
+					<a class="product-link" href="detail.html?produkt=adidas-adipure-boots">Zobraziť detail <span aria-hidden="true">↗</span></a>
+				</article>
+			</div>
+			<p class="catalog-no-results" id="catalog-no-results" hidden>Nenašli sa žiadne produkty. Skús iný názov alebo kategóriu.</p>
+			<nav class="catalog-pagination" aria-label="Stránkovanie produktov">
+				<button class="catalog-page-arrow" id="catalog-previous" type="button" aria-label="Predchádzajúca strana">← Predošlá</button>
+				<div class="catalog-page-numbers"></div>
+				<button class="catalog-page-arrow" id="catalog-next" type="button" aria-label="Nasledujúca strana">Ďalšia →</button>
+				<span class="visually-hidden" id="catalog-page-status" aria-live="polite"></span>
+			</nav>
+			<dialog class="compare-dialog" id="compare-dialog" aria-labelledby="compare-dialog-title">
+				<div class="compare-dialog-heading"><div><p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Vedľa seba</p><h2 id="compare-dialog-title">POROVNAJ <span>VÝBAVU.</span></h2></div><button class="compare-close" id="compare-close" type="button" aria-label="Zavrieť porovnanie">×</button></div>
+				<p class="compare-intro">Prehľad cien, veľkostí a hlavných údajov vybraných produktov.</p>
+				<div class="compare-table-wrap"><table class="compare-table"><caption class="visually-hidden">Porovnanie vybraných produktov</caption><tbody id="compare-table-body"></tbody></table></div>
+			</dialog>
+		</section>
+		<section class="trust">
+			<div class="page-width">
+				<div class="section-heading">
+				<div><p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Výbava pre každý zápas</p><h2>VŠETKO PRE <span>HRU AJ FANDENIE.</span></h2></div>
+				<p class="section-note">Pre hráčov na ihrisku aj fanúšikov na tribúne. Výber si jednoducho prezrieš a porovnáš.</p>
+				</div>
+				<div class="benefits-grid">
+					<article class="benefit-item">
+					<div class="benefit-icon" aria-hidden="true">⚽</div>
+					<h3>Na ihrisko</h3>
+					<p>Kopačky, lopty a tréningová výbava na každý výkop.</p>
+					</article>
+					<article class="benefit-item">
+					<div class="benefit-icon" aria-hidden="true">🏟️</div>
+					<h3>Na tribúnu</h3>
+					<p>Dresy a doplnky, s ktorými ukážeš, komu fandíš.</p>
+					</article>
+					<article class="benefit-item">
+					<div class="benefit-icon" aria-hidden="true">↗</div>
+					<h3>Jasné detaily</h3>
+					<p>Pri každom produkte nájdeš cenu, informácie aj prehľad veľkostí.</p>
+					</article>
+					<article class="benefit-item">
+					<div class="benefit-icon" aria-hidden="true">✓</div>
+					<h3>Jednoduchý výber</h3>
+					<p>Vyber veľkosť priamo pri produkte a pokračuj k objednávke.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+		<section class="shopping-help page-width" id="sprievodca">
+			<div class="section-heading">
+				<div><p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Pred nákupom</p><h2>VYBER SI <span>SPRÁVNE.</span></h2></div>
+				<p class="section-note">Veľkosti a informácie, ktoré ti pomôžu s výberom výbavy.</p>
+			</div>
+			<div class="shopping-help-grid">
+				<div class="size-guide">
+					<h3>Rýchly sprievodca veľkosťami</h3>
+					<div class="table-wrap">
+						<table class="data-table">
+							<caption>Veľkosti dostupné v katalógu a tip na výber</caption>
+							<thead><tr><th scope="col">Výbava</th><th scope="col">Veľkosti</th><th scope="col">Tip</th></tr></thead>
+							<tbody>
+								<tr><th scope="row">Dresy</th><td>S – XL</td><td>Vyber svoju bežnú veľkosť oblečenia.</td></tr>
+								<tr><th scope="row">Kopačky</th><td>EU 39 – 46</td><td>Riaď sa bežnou EU veľkosťou obuvi.</td></tr>
+								<tr><th scope="row">Brankárske rukavice</th><td>7 – 10</td><td>Zvoľ veľkosť, ktorú bežne nosíš v rukaviciach.</td></tr>
+								<tr><th scope="row">Lopty</th><td>Veľkosť 5</td><td>Štandardná veľkosť na dospelý futbal.</td></tr>
+								<tr><th scope="row">Doplnky</th><td>Univerzálna</td><td>Zvoľ univerzálnu možnosť.</td></tr>
+							</tbody>
+						</table>
+					</div>
+					<p class="size-guide-note">Konkrétne dostupné možnosti nájdeš aj na detaile každého produktu.</p>
+				</div>
+				<div class="delivery-guide">
+					<article class="delivery-card">
+						<span class="delivery-card-icon" aria-hidden="true">🚚</span>
+						<div><h3>Orientačné doručenie</h3><p>Pri produktoch počítame s doručením približne za 2–4 pracovné dni. Ide o ukážkový odhad, nie živé sledovanie zásielky.</p></div>
+					</article>
+					<article class="delivery-card">
+						<span class="delivery-card-icon" aria-hidden="true">↩</span>
+						<div><h3>Vrátenie tovaru</h3><p>Podmienky vrátenia budú zverejnené pred spustením predaja.</p><a href="objednavka.html">Prejsť k objednávke <span aria-hidden="true">↗</span></a></div>
+					</article>
+				</div>
+			</div>
+		</section>
+		<section class="reviews" id="recenzie">
+			<div class="page-width">
+				<div class="section-heading">
+					<div><p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Ohlasy fanúšikov</p><h2>ZAŽI <span>ZÁPAS NAPLNO.</span></h2></div>
+					<p class="section-note">Ilustračné recenzie — skutočné hodnotenia zákazníkov doplň po ich získaní.</p>
+				</div>
+				<div class="review-grid">
+					<details class="review-card">
+						<summary><span class="review-topline"><span class="review-badge">Ilustračná recenzia</span><span class="review-arrow" aria-hidden="true">+</span></span><span class="stars" aria-hidden="true">★★★★★</span><span class="review-preview">„Kopačky mi sadli...”</span><span class="review-meta"><strong>Hráč</strong><span>Na ihrisku</span></span></summary>
+						<p>Kopačky sú skvelé, hneď po prvom tréningu som cítil väčšiu istotu pri strieľaní. Výbava pôsobí prémiovo a vyzerá veľmi kvalitne aj po dlhšom používaní.</p>
+					</details>
+					<details class="review-card">
+						<summary><span class="review-topline"><span class="review-badge">Ilustračná recenzia</span><span class="review-arrow" aria-hidden="true">+</span></span><span class="stars" aria-hidden="true">★★★★★</span><span class="review-preview">„Dres na tribúnu...”</span><span class="review-meta"><strong>Fanúšik</strong><span>Na tribúne</span></span></summary>
+						<p>Dres pred zápasom vyzeral dokonale a kvalita je ešte lepšia, ako som čakal. Po celej sezóne sa stále drží skvele a je pohodlný ako na tribúne, tak aj pri aktivite.</p>
+					</details>
+					<details class="review-card">
+						<summary><span class="review-topline"><span class="review-badge">Ilustračná recenzia</span><span class="review-arrow" aria-hidden="true">+</span></span><span class="stars" aria-hidden="true">★★★★★</span><span class="review-preview">„Rukavice držia...”</span><span class="review-meta"><strong>Brankár</strong><span>Na ihrisku</span></span></summary>
+						<p>Rukavice dobre sedia a latexová dlaň drží loptu aj pri náročnejších zákrokoch. Oceňujem pohodlný strih a istý úchop počas celého tréningu.</p>
+					</details>
+				</div>
+			</div>
+		</section>
+
+		<section class="bundle page-width" id="zostav-si-set">
+			<div class="bundle-box">
+				<div class="bundle-copy">
+					<p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Výbava podľa tvojej pozície</p>
+					<h2>ZOSTAV SI <span>SET</span> NA ZÁPAS</h2>
+					<p>Vyber si hernú pozíciu a veľkosti. Zostavu môžeš pridať do košíka naraz a pred objednaním ju ešte upraviť.</p>
+					<form class="bundle-builder" id="bundle-builder">
+						<div class="bundle-fields">
+							<div class="form-row"><label for="bundle-role">Tvoja pozícia</label><select id="bundle-role" name="role"><option value="attacker">Útočník · rýchlosť</option><option value="defender">Obranca · istota</option><option value="goalkeeper">Brankár · zákroky</option></select></div>
+							<div class="form-row"><label for="bundle-clothing-size">Veľkosť dresu</label><select id="bundle-clothing-size" name="clothing-size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select></div>
+							<div class="form-row" id="bundle-footwear-row"><label for="bundle-footwear-size">Veľkosť kopačiek (EU)</label><select id="bundle-footwear-size" name="footwear-size"></select></div>
+							<div class="form-row" id="bundle-glove-row" hidden><label for="bundle-glove-size">Veľkosť rukavíc</label><select id="bundle-glove-size" name="glove-size"><option>7</option><option selected>8</option><option>9</option><option>10</option></select></div>
+						</div>
+						<ul class="bundle-includes" id="bundle-includes"></ul>
+						<div class="bundle-total"><span>Spolu za zostavu</span><strong id="bundle-total">0,00 €</strong></div>
+						<button class="button button-dark" id="bundle-add" type="submit">Pridať celú zostavu do košíka <span aria-hidden="true">↗</span></button>
+						<p class="bundle-status" id="bundle-status" role="status" aria-live="polite"></p>
+						<a class="bundle-cart-link" id="bundle-cart-link" href="objednavka.html" hidden>Upraviť zostavu v košíku <span aria-hidden="true">↗</span></a>
+					</form>
+				</div>
+				<div class="bundle-visual" aria-hidden="true">
+					<div class="bundle-card card-one"></div>
+					<div class="bundle-card card-two"></div>
+					<div class="bundle-card card-three"></div>
+				</div>
+			</div>
+		</section>
+		<section class="faq page-width" id="faq" aria-label="Často kladené otázky">
+			<div class="faq-header">
+				<p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> FAQ</p>
+				<h2>ČASTO <span>KLADENÉ</span> OTÁZKY</h2>
+			</div>
+			<div class="faq-list">
+				<details class="faq-item">
+					<summary>Koľko trvá doručenie?</summary>
+					<p>Produktový detail zobrazuje orientačný odhad 2–4 pracovné dni. V tomto ukážkovom obchode nejde o potvrdený termín doručenia.</p>
+				</details>
+				<details class="faq-item">
+					<summary>Ako si vyberiem správnu veľkosť?</summary>
+					<p>Pri každom produkte nájdeš prehľad veľkostí. Orientačný sprievodca je v sekcii Pred nákupom.</p>
+				</details>
+				<details class="faq-item">
+					<summary>Môžem vrátiť tovar, ak sa mi nehodí?</summary>
+					<p>Podmienky vrátenia tovaru budú zverejnené pred spustením skutočného e-shopu.</p>
+				</details>
+				<details class="faq-item">
+					<summary>Máte aj výbavu pre brankárov?</summary>
+					<p>Áno, katalóg obsahuje brankárske rukavice aj ďalšiu výbavu na ihrisko a tribúnu.</p>
+				</details>
+				<details class="faq-item">
+					<summary>Ako fungujú GÓL body?</summary>
+					<p>Za každé celé euro získaš 1 bod. Každých 100 bodov môžeš pri nákupe v hodnote aspoň 5 € vymeniť za zľavu 5 €. V tomto ukážkovom obchode sa body ukladajú iba v prehliadači.</p>
+				</details>
+			</div>
+		</section>
+		<section class="strip-cta"><div class="page-width strip-inner"><p>PRIPRAVENÝ NA ĎALŠÍ ZÁPAS?</p><a href="#produkty">Vyber si svoju výbavu <span aria-hidden="true">↗</span></a></div></section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="footer-main page-width">
+			<div class="footer-brand"><a class="brand brand-footer" href="index.html" aria-label="Gól 90 – hlavná stránka"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 11 6 0 3 5-2 6h-7l-3-6 3-5Z M13 11 8 7 M19 11l5-4 M10 16H4 M22 16h6 M13 22l-3 4 M20 22l3 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></span><span class="brand-name">GÓL <span class="brand-light">90</span></span></a><p>Futbal patrí všetkým.<br>Hraj, fandi a ži naplno.</p></div>
+			<div class="footer-column"><h2>Rýchle odkazy</h2><a href="index.html#produkty">Produkty</a><a href="darcekove-karty.html">Darčekové karty</a><a href="index.html#sprievodca">Veľkosti a informácie</a><a href="index.html#recenzie">Recenzie</a></div>
+			<div class="footer-column"><h2>Nákup</h2><a href="objednavka.html">Objednávka</a><a href="index.html#faq">Časté otázky</a><a href="detail.html?produkt=real-madrid">Detail produktu</a></div>
+			<div class="footer-column hours-column"><h2>Informácie</h2><p class="footer-note">Ukážkový obchod: objednávky ani platby sa nespracúvajú. Sklad, doručenie a GÓL body sú len ukážkové; údaje zostávajú v tomto prehliadači.</p></div>
+		</div>
+		<div class="footer-bottom"><div class="page-width footer-bottom-inner"><span>© 2026 GÓL 90. Všetky práva vyhradené.</span><span>HRAJ SVOJE. FANDI NAPLNO.</span></div></div>
+	</footer>
+	<script src="app.js"></script>
+</body>
+</html>

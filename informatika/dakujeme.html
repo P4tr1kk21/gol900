@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Informácie o objednávaní futbalovej výbavy v GÓL 90.">
+  <title>Objednávka | GÓL 90</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Gól 90 – hlavná stránka"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 11 6 0 3 5-2 6h-7l-3-6 3-5Z M13 11 8 7 M19 11l5-4 M10 16H4 M22 16h6 M13 22l-3 4 M20 22l3 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></span><span class="brand-name">GÓL <span class="brand-light">90</span></span></a>
+    <nav class="main-nav" aria-label="Hlavná navigácia"><a href="index.html">Domov</a><a href="detail.html?produkt=real-madrid">Produkt</a><a href="hra.html">Hra</a><a href="darcekove-karty.html">Darčekové karty</a><a href="objednavka.html">Objednávka</a></nav>
+    <a class="header-cta" href="objednavka.html">Nakupovať <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main class="thanks-main">
+    <div class="thanks-image"><img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1800&q=85" alt="Osvetlený futbalový štadión"></div>
+    <div class="thanks-panel">
+      <div class="thanks-message">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Objednávka dokončená</p>
+        <p class="thanks-mark" aria-hidden="true">✓</p>
+        <h1>ĎAKUJEME,<br><span>FANÚŠIKU!</span></h1>
+        <p class="thanks-copy" id="thanks-copy">Ďakujeme za tvoj výber, fanúšik GÓL 90.</p>
+        <a class="button button-lime" href="index.html#produkty">Späť na produkty <span aria-hidden="true">↗</span></a>
+      </div>
+      <section class="thanks-ticket" aria-label="Vstupenka s prehľadom objednávky">
+        <div class="thanks-ticket-header"><span>GÓL 90 <b>·</b> MATCHDAY</span><strong><span aria-hidden="true">✓</span> POTVRDENÉ</strong></div>
+        <p class="thanks-ticket-reference"><span>REFERENCIA OBJEDNÁVKY</span><strong id="thanks-reference">GÓL 90</strong></p>
+        <p class="thanks-ticket-list-title">VÝBAVA NA ZÁPAS</p>
+        <ul class="thanks-order-list" id="thanks-order-list"></ul>
+        <p class="thanks-discount" id="thanks-discount" hidden></p>
+        <p class="thanks-total">SPOLU <strong id="thanks-total"></strong></p>
+        <p class="thanks-loyalty" id="thanks-loyalty" role="status" aria-live="polite"></p>
+        <p class="thanks-payment-note">Ukážková objednávka · Platba nebola spracovaná ani uložená.</p>
+      </section>
+    </div>
+  </main>
+  <dialog class="purchase-rating-dialog" id="purchase-rating-dialog" aria-labelledby="purchase-rating-title">
+    <form class="purchase-rating-form" id="purchase-rating-form">
+      <button class="purchase-rating-close" type="button" id="purchase-rating-close" aria-label="Zavrieť hodnotenie">×</button>
+      <p class="eyebrow eyebrow-dark">Tvoj názor nás zaujíma</p>
+      <h2 id="purchase-rating-title">Ako hodnotíš svoj nákup?</h2>
+      <p>Vyber počet hviezdičiek pre svoju skúsenosť s nákupom.</p>
+      <fieldset class="purchase-rating-options">
+        <legend class="visually-hidden">Hodnotenie nákupu od 1 do 5 hviezdičiek</legend>
+        <label><input type="radio" name="purchase-rating" value="1" required><span aria-label="1 hviezdička">★</span></label>
+        <label><input type="radio" name="purchase-rating" value="2"><span aria-label="2 hviezdičky">★</span></label>
+        <label><input type="radio" name="purchase-rating" value="3"><span aria-label="3 hviezdičky">★</span></label>
+        <label><input type="radio" name="purchase-rating" value="4"><span aria-label="4 hviezdičky">★</span></label>
+        <label><input type="radio" name="purchase-rating" value="5"><span aria-label="5 hviezdičiek">★</span></label>
+      </fieldset>
+      <button class="button button-dark" type="submit">Odoslať hodnotenie <span aria-hidden="true">↗</span></button>
+      <p class="purchase-rating-message" id="purchase-rating-message" role="status" hidden></p>
+      <button class="purchase-rating-later" type="button" id="purchase-rating-later">Teraz nie</button>
+    </form>
+  </dialog>
+  <footer class="site-footer"><div class="footer-main page-width">
+    <div class="footer-brand"><a class="brand brand-footer" href="index.html" aria-label="Gól 90 – hlavná stránka"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 11 6 0 3 5-2 6h-7l-3-6 3-5Z M13 11 8 7 M19 11l5-4 M10 16H4 M22 16h6 M13 22l-3 4 M20 22l3 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></span><span class="brand-name">GÓL <span class="brand-light">90</span></span></a><p>Futbal patrí všetkým.<br>Hraj, fandi a ži naplno.</p></div>
+    <div class="footer-column"><h2>Rýchle odkazy</h2><a href="index.html#produkty">Produkty</a><a href="darcekove-karty.html">Darčekové karty</a><a href="index.html#sprievodca">Veľkosti a informácie</a><a href="index.html#recenzie">Recenzie</a></div>
+    <div class="footer-column"><h2>Nákup</h2><a href="objednavka.html">Objednávka</a><a href="index.html#faq">Časté otázky</a><a href="detail.html?produkt=real-madrid">Detail produktu</a></div>
+    <div class="footer-column hours-column"><h2>Informácie</h2><p class="footer-note">Ukážkový obchod: objednávky ani platby sa nespracúvajú. Údaje darčekovej karty zostanú len v tomto prehliadači; e-mail sa neodošle.</p></div>
+  </div><div class="footer-bottom"><div class="page-width footer-bottom-inner"><span>© 2026 GÓL 90. Všetky práva vyhradené.</span><span>HRAJ SVOJE. FANDI NAPLNO.</span></div></div></footer>
+  <script>
+    const orderQuery = new URLSearchParams(window.location.search);
+    const orderedProduct = orderQuery.get('produkt');
+    const products = {
+      'real-madrid': { name: 'Dres Real Madrid', price: 7990, campaignPrice: 6792 },
+      'nike-mercurial': { name: 'Nike Mercurial', price: 11900, campaignPrice: 10115, editions: { academy: 11900, pro: 15900, elite: 19900 } },
+      'adidas-ball': { name: 'Lopta Adidas', price: 2792 },
+      gloves: { name: 'Brankárske rukavice', price: 3992 },
+      scarf: { name: 'Šál Slovensko', price: 1850 },
+      'sports-bag': { name: 'Športová taška', price: 4200 },
+      arsenal: { name: 'Dres Arsenal', price: 6990, campaignPrice: 5942 },
+      'nike-tiempo': { name: 'Nike Tiempo', price: 9900, campaignPrice: 8415, editions: { academy: 9900, pro: 13900, elite: 17900 } },
+      'match-ball': { name: 'Lopta Match Pro', price: 3990 },
+      'shin-guards': { name: 'Chrániče Pro Shield', price: 2490 },
+      'training-jersey': { name: 'Tréningový dres GÓL 90', price: 3490 },
+      'matchday-bottle': { name: 'Fľaša Matchday', price: 1250 },
+      'team-red-jersey': { name: 'Dres Team Red', price: 7490 },
+      'retro-stripe-jersey': { name: 'Dres Retro Stripe', price: 6490 },
+      'adidas-copa-boots': { name: 'Adidas Copa', price: 8990, editions: { academy: 8990, pro: 12990, elite: 16990 } },
+      'adidas-speed-boots': { name: 'Adidas Speed', price: 9990, editions: { academy: 9990, pro: 13990, elite: 17990 } },
+      'nike-vapor-17-boots': { name: 'Nike Mercurial Vapor 17', price: 11990, editions: { academy: 11990, pro: 15990, elite: 19990 } },
+      'nike-superfly-11-boots': { name: 'Nike Mercurial Superfly 11', price: 12490, editions: { academy: 12490, pro: 16990, elite: 20990 } },
+      'nike-phantom-6-boots': { name: 'Nike Phantom 6', price: 11990, editions: { academy: 11990, pro: 15990, elite: 20990 } },
+      'nike-tiempo-maestro-boots': { name: 'Nike Tiempo Maestro', price: 10990, editions: { academy: 10990, pro: 14990, elite: 18990 } },
+      'adidas-f50-hyperfast-boots': { name: 'adidas F50 Hyperfast', price: 11990, editions: { academy: 11990, pro: 15990, elite: 19990 } },
+      'adidas-predator-boots': { name: 'adidas Predator', price: 11990, editions: { academy: 11990, pro: 15990, elite: 19990 } },
+      'adidas-adipure-boots': { name: 'adidas adiPURE', price: 12990, editions: { academy: 12990, pro: 16990, elite: 21990 } },
+      'gift-card-25': { name: 'Darčeková karta 25 €', price: 2500 },
+      'gift-card-50': { name: 'Darčeková karta 50 €', price: 5000 },
+      'gift-card-75': { name: 'Darčeková karta 75 €', price: 7500 },
+      'gift-card-100': { name: 'Darčeková karta 100 €', price: 10000 }
+    };
+    const quantity = Number(orderQuery.get('kusy'));
+    const christmasCampaignActive = Date.now() < Date.parse('2026-12-25T00:00:00+01:00');
+    if (orderQuery.get('objednane') !== '1' || !products[orderedProduct] || !Number.isInteger(quantity) || quantity < 1 || quantity > 20) {
+      window.location.replace('index.html#produkty');
+    } else {
+      const savedOrder = localStorage.getItem('gol90-last-order');
+      let orderItems = [];
+      try {
+        const parsedOrder = JSON.parse(savedOrder || 'null');
+        if (Array.isArray(parsedOrder)) {
+          orderItems = parsedOrder.filter((item) =>
+            item && products[item.id] && Number.isInteger(item.quantity) && item.quantity >= 1 && item.quantity <= 20
+          ).map((item) => {
+            const product = products[item.id];
+            const allowedJerseyIds = ['real-madrid', 'arsenal', 'training-jersey', 'team-red-jersey', 'retro-stripe-jersey'];
+            const personalization = allowedJerseyIds.includes(item.id) &&
+              item.personalization && typeof item.personalization.name === 'string' &&
+              item.personalization.name.trim().length <= 12 &&
+              Number.isInteger(Number(item.personalization.number)) &&
+              Number(item.personalization.number) >= 1 && Number(item.personalization.number) <= 99
+              ? { name: item.personalization.name.trim().toLocaleUpperCase('sk'), number: Number(item.personalization.number) }
+              : null;
+            const edition = product.editions && ['academy', 'pro', 'elite'].includes(item.edition)
+              ? item.edition
+              : null;
+            const editionPrice = product.editions?.[edition] || product.price;
+            const currentPrice = christmasCampaignActive && product.campaignPrice
+              ? Math.round(editionPrice * product.campaignPrice / product.price)
+              : editionPrice;
+            return {
+              ...product,
+              price: currentPrice + (personalization ? 800 : 0),
+              quantity: item.quantity,
+              size: item.size,
+              edition,
+              gift: item.gift && typeof item.gift === 'object' ? item.gift : null,
+              personalization
+            };
+          });
+        }
+      } catch (error) {
+        console.error('Potvrdenie objednávky sa nepodarilo načítať.', error);
+      }
+      if (orderItems.length === 0) {
+        const product = products[orderedProduct];
+        const edition = product.editions && ['academy', 'pro', 'elite'].includes(orderQuery.get('edicia'))
+          ? orderQuery.get('edicia')
+          : null;
+        const editionPrice = product.editions?.[edition] || product.price;
+        orderItems = [{
+          ...product,
+          price: christmasCampaignActive && product.campaignPrice
+            ? Math.round(editionPrice * product.campaignPrice / product.price)
+            : editionPrice,
+          quantity,
+          size: orderQuery.get('velkost'),
+          edition
+        }];
+      }
+      const orderList = document.getElementById('thanks-order-list');
+      const formatPrice = (priceInCents) => new Intl.NumberFormat('sk-SK', {
+        style: 'currency',
+        currency: 'EUR'
+      }).format(priceInCents / 100);
+      const grossTotal = orderItems.reduce((sum, item) => sum + item.price * item.quantity, 0);
+      const orderReference = orderQuery.get('ref');
+      document.getElementById('thanks-reference').textContent = orderReference
+        ? orderReference.toLocaleUpperCase('en')
+        : 'GÓL 90 · MATCHDAY';
+      const loyaltyOutput = document.getElementById('thanks-loyalty');
+      const discountOutput = document.getElementById('thanks-discount');
+      let orderMeta = null;
+      let metadataReadFailed = false;
+      try {
+        const savedMeta = localStorage.getItem('gol90-last-order-meta');
+        if (savedMeta) {
+          const parsedMeta = JSON.parse(savedMeta);
+          if (parsedMeta && typeof parsedMeta.reference === 'string' &&
+            Number.isInteger(parsedMeta.discountCents) && parsedMeta.discountCents >= 0 && parsedMeta.discountCents <= 500 &&
+            Number.isInteger(parsedMeta.pointsRedeemed) && parsedMeta.pointsRedeemed >= 0 && parsedMeta.pointsRedeemed <= 100) {
+            orderMeta = parsedMeta;
+          } else {
+            throw new TypeError('Údaje o zľave objednávky nemajú správny formát.');
+          }
+        }
+      } catch (error) {
+        console.error('Zľavu z vernostných bodov sa nepodarilo načítať.', error);
+        metadataReadFailed = true;
+        loyaltyOutput.textContent = 'Zľavu z vernostných bodov sa nepodarilo overiť.';
+      }
+
+      let loyalty = null;
+      try {
+        const savedLoyalty = localStorage.getItem('gol90-loyalty');
+        loyalty = savedLoyalty ? JSON.parse(savedLoyalty) : { points: 0, processedOrders: [] };
+        if (!loyalty || !Number.isSafeInteger(loyalty.points) || loyalty.points < 0 ||
+          !Array.isArray(loyalty.processedOrders) ||
+          loyalty.processedOrders.some((reference) => typeof reference !== 'string')) {
+          throw new TypeError('Stav vernostného programu nemá správny formát.');
+        }
+      } catch (error) {
+        console.error('Vernostné body sa nepodarilo načítať.', error);
+        loyalty = null;
+        loyaltyOutput.textContent = 'Vernostné body sa nepodarilo načítať z tohto prehliadača.';
+      }
+
+      const alreadyProcessed = Boolean(orderReference && loyalty?.processedOrders.includes(orderReference));
+      const matchingOrderMeta = orderMeta?.reference === orderReference ? orderMeta : null;
+      const canRedeem = matchingOrderMeta && matchingOrderMeta.pointsRedeemed === 100 &&
+        matchingOrderMeta.discountCents === 500 &&
+        (alreadyProcessed || loyalty?.points >= matchingOrderMeta.pointsRedeemed);
+      const discountCents = canRedeem ? Math.min(grossTotal, matchingOrderMeta.discountCents) : 0;
+      const total = Math.max(0, grossTotal - discountCents);
+      discountOutput.hidden = discountCents === 0;
+      discountOutput.textContent = discountCents
+        ? `Zľava za GÓL body: −${formatPrice(discountCents)}`
+        : '';
+
+      orderItems.forEach((item) => {
+        const line = document.createElement('li');
+        const description = `${item.name}${item.edition ? ` · ${item.edition[0].toLocaleUpperCase('sk')}${item.edition.slice(1)}` : ''}${item.size && item.size !== 'digital' ? ` (${item.size === 'univerzalna' ? 'univerzálna' : item.size})` : ''}${item.personalization ? ` · ${item.personalization.name} #${item.personalization.number}` : ''} × ${item.quantity}`;
+        const itemDescription = document.createElement('span');
+        itemDescription.className = 'thanks-item-description';
+        itemDescription.textContent = description;
+        const itemPrice = document.createElement('strong');
+        itemPrice.className = 'thanks-item-price';
+        itemPrice.textContent = formatPrice(item.price * item.quantity);
+        line.append(itemDescription, itemPrice);
+        if (item.gift && typeof item.gift.recipient === 'string') {
+          const recipient = document.createElement('small');
+          recipient.className = 'thanks-gift-note';
+          recipient.textContent = `Pre ${item.gift.recipient}${typeof item.gift.email === 'string' ? ` · ${item.gift.email}` : ''}${typeof item.gift.design === 'string' ? ` · motív ${item.gift.design}` : ''}${typeof item.gift.message === 'string' && item.gift.message ? ` · „${item.gift.message}“` : ''}`;
+          line.append(recipient);
+        }
+        orderList.append(line);
+      });
+      document.getElementById('thanks-total').textContent = formatPrice(total);
+      document.getElementById('thanks-copy').textContent =
+        'Tvoj výber bol potvrdený; nižšie nájdeš zhrnutie položiek.';
+      if (loyalty) {
+        const pointsEarned = orderReference && !alreadyProcessed ? Math.floor(total / 100) : 0;
+        let loyaltySaveFailed = false;
+        if (orderReference && !alreadyProcessed) {
+          loyalty.points -= canRedeem ? matchingOrderMeta.pointsRedeemed : 0;
+          loyalty.points += pointsEarned;
+          loyalty.processedOrders = [...loyalty.processedOrders, orderReference].slice(-100);
+          try {
+            localStorage.setItem('gol90-loyalty', JSON.stringify(loyalty));
+          } catch (error) {
+            console.error('Vernostné body sa nepodarilo uložiť.', error);
+            loyaltySaveFailed = true;
+          }
+        }
+        if (loyaltySaveFailed) {
+          loyaltyOutput.textContent = 'Vernostné body sa nepodarilo uložiť v tomto prehliadači.';
+        } else if (alreadyProcessed) {
+          loyaltyOutput.textContent = `Táto objednávka už bola započítaná. Tvoj stav: ${loyalty.points} GÓL bodov.`;
+        } else if (orderReference) {
+          loyaltyOutput.textContent = canRedeem
+            ? `Uplatnil si 100 bodov a získal ďalších ${pointsEarned}. Zostatok: ${loyalty.points} bodov.`
+            : `Získal si ${pointsEarned} GÓL bodov. V tomto prehliadači máš spolu ${loyalty.points} bodov.`;
+        } else {
+          loyaltyOutput.textContent = `Tvoj stav: ${loyalty.points} GÓL bodov · ukážkový vernostný program.`;
+        }
+        if (metadataReadFailed) loyaltyOutput.textContent += ' Zľavu z bodov sa nepodarilo overiť.';
+      }
+      localStorage.removeItem('gol90-cart');
+      const ratingDialog = document.getElementById('purchase-rating-dialog');
+      const ratingForm = document.getElementById('purchase-rating-form');
+      const ratingMessage = document.getElementById('purchase-rating-message');
+      const closeRatingDialog = () => ratingDialog.close();
+      document.getElementById('purchase-rating-close').addEventListener('click', closeRatingDialog);
+      document.getElementById('purchase-rating-later').addEventListener('click', closeRatingDialog);
+      ratingForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const rating = new FormData(ratingForm).get('purchase-rating');
+        const ratingValue = Number(rating);
+        if (!Number.isInteger(ratingValue) || ratingValue < 1 || ratingValue > 5) {
+          ratingMessage.textContent = 'Pred odoslaním vyber počet hviezdičiek.';
+          ratingMessage.hidden = false;
+          return;
+        }
+        try {
+          localStorage.setItem('gol90-purchase-rating', JSON.stringify({
+            rating: ratingValue,
+            ratedAt: new Date().toISOString()
+          }));
+        } catch (error) {
+          console.error('Hodnotenie nákupu sa nepodarilo uložiť.', error);
+          ratingMessage.textContent = 'Hodnotenie sa nepodarilo uložiť. Skús to znova.';
+          ratingMessage.hidden = false;
+          return;
+        }
+        ratingMessage.textContent = `Ďakujeme za tvoje hodnotenie: ${ratingValue} z 5 hviezdičiek. Okno sa zavrie o chvíľu.`;
+        ratingMessage.hidden = false;
+        const submitButton = ratingForm.querySelector('button[type="submit"]');
+        submitButton.disabled = true;
+        submitButton.textContent = 'Hodnotenie uložené ✓';
+        ratingForm.querySelectorAll('input[name="purchase-rating"]').forEach((input) => {
+          input.disabled = true;
+        });
+        window.setTimeout(() => {
+          if (ratingDialog.open) ratingDialog.close();
+        }, 2000);
+      });
+      ratingDialog.showModal();
+    }
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
